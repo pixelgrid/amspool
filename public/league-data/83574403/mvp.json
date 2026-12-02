@@ -54,33 +54,6 @@
     }
   },
   {
-    "playerId": "1387204",
-    "name": "Remco Homan",
-    "url": "https://cuescore.com/player/Remco+Homan/1387204",
-    "mvp": "87.5%",
-    "participationRate": 100,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 4,
-        "matchesWon": 4,
-        "framesWon": 16,
-        "framesLost": 4
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 3
-      },
-      "10-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 2,
-        "framesWon": 14,
-        "framesLost": 6
-      }
-    }
-  },
-  {
     "playerId": "1160037",
     "name": "Dennis Jongejan",
     "url": "https://cuescore.com/player/Dennis+Jongejan/1160037",
@@ -135,29 +108,29 @@
     }
   },
   {
-    "playerId": "52320367",
-    "name": "Jurij Menih",
-    "url": "https://cuescore.com/player/Jurij+Menih/52320367",
+    "playerId": "64409926",
+    "name": "Sjoerd van Heiningen",
+    "url": "https://cuescore.com/player/Sjoerd+van+Heiningen/64409926",
     "mvp": "85.7%",
-    "participationRate": 75,
+    "participationRate": 62.5,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 4,
-        "matchesWon": 3,
-        "framesWon": 12,
-        "framesLost": 8
-      },
-      "9-Ball": {
         "matchesPlayed": 2,
         "matchesWon": 2,
-        "framesWon": 10,
-        "framesLost": 6
+        "framesWon": 8,
+        "framesLost": 1
       },
-      "10-Ball": {
+      "9-Ball": {
         "matchesPlayed": 1,
         "matchesWon": 1,
         "framesWon": 5,
-        "framesLost": 1
+        "framesLost": 3
+      },
+      "10-Ball": {
+        "matchesPlayed": 4,
+        "matchesWon": 3,
+        "framesWon": 19,
+        "framesLost": 14
       }
     }
   },
@@ -219,14 +192,14 @@
     "playerId": "63515920",
     "name": "Martin Van Eeuwijk",
     "url": "https://cuescore.com/player/Martin+Van+Eeuwijk/63515920",
-    "mvp": "80.0%",
+    "mvp": "81.8%",
     "participationRate": 100,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 7,
-        "matchesWon": 5,
-        "framesWon": 23,
-        "framesLost": 17
+        "matchesPlayed": 8,
+        "matchesWon": 6,
+        "framesWon": 27,
+        "framesLost": 19
       },
       "9-Ball": {
         "matchesPlayed": 1,
@@ -243,29 +216,83 @@
     }
   },
   {
-    "playerId": "1164697",
-    "name": "Bram Singor",
-    "url": "https://cuescore.com/player/Bram+Singor/1164697",
-    "mvp": "80.0%",
-    "participationRate": 71.4,
+    "playerId": "1387204",
+    "name": "Remco Homan",
+    "url": "https://cuescore.com/player/Remco+Homan/1387204",
+    "mvp": "77.8%",
+    "participationRate": 100,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
+        "matchesPlayed": 4,
+        "matchesWon": 4,
+        "framesWon": 16,
+        "framesLost": 4
       },
       "9-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 4,
-        "framesWon": 22,
-        "framesLost": 15
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 3
       },
       "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
+        "matchesPlayed": 4,
+        "matchesWon": 2,
+        "framesWon": 18,
+        "framesLost": 11
+      }
+    }
+  },
+  {
+    "playerId": "15499606",
+    "name": "Toby Griffioen",
+    "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
+    "mvp": "75.0%",
+    "participationRate": 88.9,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 7
+      },
+      "9-Ball": {
+        "matchesPlayed": 4,
+        "matchesWon": 4,
+        "framesWon": 20,
+        "framesLost": 8
+      },
+      "10-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 9,
+        "framesLost": 8
+      }
+    }
+  },
+  {
+    "playerId": "52320367",
+    "name": "Jurij Menih",
+    "url": "https://cuescore.com/player/Jurij+Menih/52320367",
+    "mvp": "75.0%",
+    "participationRate": 77.8,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 4,
+        "matchesWon": 3,
+        "framesWon": 12,
+        "framesLost": 8
+      },
+      "9-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 2,
+        "framesWon": 10,
+        "framesLost": 6
+      },
+      "10-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 7,
+        "framesLost": 6
       }
     }
   },
@@ -274,7 +301,7 @@
     "name": "Chris Rudd",
     "url": "https://cuescore.com/player/Chris+Rudd/30158077",
     "mvp": "75.0%",
-    "participationRate": 85.7,
+    "participationRate": 75,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 5,
@@ -324,29 +351,56 @@
     }
   },
   {
-    "playerId": "15499606",
-    "name": "Toby Griffioen",
-    "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
+    "playerId": "30138355",
+    "name": "Oscar Boot",
+    "url": "https://cuescore.com/player/Oscar+Boot/30138355",
     "mvp": "71.4%",
-    "participationRate": 87.5,
+    "participationRate": 75,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 7
+        "matchesPlayed": 3,
+        "matchesWon": 2,
+        "framesWon": 10,
+        "framesLost": 5
       },
       "9-Ball": {
         "matchesPlayed": 3,
         "matchesWon": 3,
         "framesWon": 15,
-        "framesLost": 7
+        "framesLost": 11
       },
       "10-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 1,
-        "framesWon": 9,
-        "framesLost": 8
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 2,
+        "framesLost": 5
+      }
+    }
+  },
+  {
+    "playerId": "17920120",
+    "name": "Daan van Doorne",
+    "url": "https://cuescore.com/player/Daan+van+Doorne/17920120",
+    "mvp": "71.4%",
+    "participationRate": 75,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 7,
+        "matchesWon": 5,
+        "framesWon": 22,
+        "framesLost": 17
+      },
+      "9-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
       }
     }
   },
@@ -381,14 +435,14 @@
     "playerId": "51496804",
     "name": "Bjorn Lucas",
     "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
-    "mvp": "66.7%",
+    "mvp": "70.0%",
     "participationRate": 100,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 3,
-        "framesWon": 17,
-        "framesLost": 9
+        "matchesPlayed": 6,
+        "matchesWon": 4,
+        "framesWon": 21,
+        "framesLost": 11
       },
       "9-Ball": {
         "matchesPlayed": 1,
@@ -459,29 +513,29 @@
     }
   },
   {
-    "playerId": "30138355",
-    "name": "Oscar Boot",
-    "url": "https://cuescore.com/player/Oscar+Boot/30138355",
+    "playerId": "1164697",
+    "name": "Bram Singor",
+    "url": "https://cuescore.com/player/Bram+Singor/1164697",
     "mvp": "66.7%",
-    "participationRate": 71.4,
+    "participationRate": 75,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 2,
-        "framesWon": 10,
-        "framesLost": 5
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
       },
       "9-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 2,
-        "framesWon": 10,
-        "framesLost": 7
+        "matchesPlayed": 6,
+        "matchesWon": 4,
+        "framesWon": 26,
+        "framesLost": 20
       },
       "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 2,
-        "framesLost": 5
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
       }
     }
   },
@@ -536,6 +590,33 @@
         "matchesWon": 5,
         "framesWon": 28,
         "framesLost": 18
+      }
+    }
+  },
+  {
+    "playerId": "1187468",
+    "name": "Rustam Ahmedbaev",
+    "url": "https://cuescore.com/player/Rustam+Ahmedbaev/1187468",
+    "mvp": "62.5%",
+    "participationRate": 87.5,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": 7,
+        "matchesWon": 4,
+        "framesWon": 24,
+        "framesLost": 26
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 1
       }
     }
   },
@@ -621,33 +702,6 @@
     }
   },
   {
-    "playerId": "17920120",
-    "name": "Daan van Doorne",
-    "url": "https://cuescore.com/player/Daan+van+Doorne/17920120",
-    "mvp": "60.0%",
-    "participationRate": 71.4,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 3,
-        "framesWon": 14,
-        "framesLost": 11
-      },
-      "9-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      }
-    }
-  },
-  {
     "playerId": "15765149",
     "name": "Sam Vrind",
     "url": "https://cuescore.com/player/Sam+Vrind/15765149",
@@ -671,60 +725,6 @@
         "matchesWon": 2,
         "framesWon": 20,
         "framesLost": 18
-      }
-    }
-  },
-  {
-    "playerId": "1187468",
-    "name": "Rustam Ahmedbaev",
-    "url": "https://cuescore.com/player/Rustam+Ahmedbaev/1187468",
-    "mvp": "57.1%",
-    "participationRate": 85.7,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": 6,
-        "matchesWon": 3,
-        "framesWon": 19,
-        "framesLost": 23
-      },
-      "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 1
-      }
-    }
-  },
-  {
-    "playerId": "58363348",
-    "name": "Casper Stumpel",
-    "url": "https://cuescore.com/player/Casper+Stumpel/58363348",
-    "mvp": "55.6%",
-    "participationRate": 100,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 2,
-        "framesWon": 11,
-        "framesLost": 9
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 3
-      },
-      "10-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 2,
-        "framesWon": 15,
-        "framesLost": 21
       }
     }
   },
@@ -786,14 +786,14 @@
     "playerId": "74922817",
     "name": "Sirvan Panahi",
     "url": "https://cuescore.com/player/Sirvan+Panahi/74922817",
-    "mvp": "50.0%",
+    "mvp": "53.8%",
     "participationRate": 100,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 2,
-        "framesWon": 11,
-        "framesLost": 17
+        "matchesPlayed": 6,
+        "matchesWon": 3,
+        "framesWon": 15,
+        "framesLost": 20
       },
       "9-Ball": {
         "matchesPlayed": 5,
@@ -810,29 +810,29 @@
     }
   },
   {
-    "playerId": "46399831",
-    "name": "Gurps",
-    "url": "https://cuescore.com/player/Gurps/46399831",
+    "playerId": "58363348",
+    "name": "Casper Stumpel",
+    "url": "https://cuescore.com/player/Casper+Stumpel/58363348",
     "mvp": "50.0%",
     "participationRate": 100,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 1,
-        "framesWon": 6,
-        "framesLost": 11
+        "matchesPlayed": 4,
+        "matchesWon": 2,
+        "framesWon": 13,
+        "framesLost": 13
       },
       "9-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 2,
-        "framesWon": 19,
-        "framesLost": 19
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 3
       },
       "10-Ball": {
-        "matchesPlayed": 2,
+        "matchesPlayed": 5,
         "matchesWon": 2,
-        "framesWon": 10,
-        "framesLost": 4
+        "framesWon": 15,
+        "framesLost": 21
       }
     }
   },
@@ -891,29 +891,56 @@
     }
   },
   {
-    "playerId": "60482017",
-    "name": "Jeroen Melchers",
-    "url": "https://cuescore.com/player/Jeroen+Melchers/60482017",
+    "playerId": "46399831",
+    "name": "Gurps",
+    "url": "https://cuescore.com/player/Gurps/46399831",
     "mvp": "45.5%",
     "participationRate": 100,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 4,
+        "matchesWon": 1,
+        "framesWon": 6,
+        "framesLost": 15
+      },
+      "9-Ball": {
+        "matchesPlayed": 5,
         "matchesWon": 2,
-        "framesWon": 11,
-        "framesLost": 11
+        "framesWon": 19,
+        "framesLost": 19
+      },
+      "10-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 2,
+        "framesWon": 10,
+        "framesLost": 4
+      }
+    }
+  },
+  {
+    "playerId": "45628627",
+    "name": "Yusuf Güzel",
+    "url": "https://cuescore.com/player/Yusuf+G%C3%BCzel/45628627",
+    "mvp": "45.5%",
+    "participationRate": 100,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "framesWon": 1,
+        "framesLost": 8
       },
       "9-Ball": {
         "matchesPlayed": 6,
-        "matchesWon": 3,
-        "framesWon": 25,
-        "framesLost": 23
+        "matchesWon": 4,
+        "framesWon": 24,
+        "framesLost": 17
       },
       "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 2,
-        "framesLost": 5
+        "matchesPlayed": 3,
+        "matchesWon": 1,
+        "framesWon": 8,
+        "framesLost": 13
       }
     }
   },
@@ -999,29 +1026,29 @@
     }
   },
   {
-    "playerId": "16760332",
-    "name": "Matthijs Bakker",
-    "url": "https://cuescore.com/player/Matthijs+Bakker/16760332",
-    "mvp": "42.9%",
+    "playerId": "60482017",
+    "name": "Jeroen Melchers",
+    "url": "https://cuescore.com/player/Jeroen+Melchers/60482017",
+    "mvp": "41.7%",
     "participationRate": 100,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
+        "matchesPlayed": 5,
+        "matchesWon": 2,
+        "framesWon": 14,
+        "framesLost": 15
       },
       "9-Ball": {
-        "matchesPlayed": 7,
+        "matchesPlayed": 6,
         "matchesWon": 3,
-        "framesWon": 29,
-        "framesLost": 30
+        "framesWon": 25,
+        "framesLost": 23
       },
       "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 2,
+        "framesLost": 5
       }
     }
   },
@@ -1053,6 +1080,33 @@
     }
   },
   {
+    "playerId": "16760332",
+    "name": "Matthijs Bakker",
+    "url": "https://cuescore.com/player/Matthijs+Bakker/16760332",
+    "mvp": "37.5%",
+    "participationRate": 100,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": 8,
+        "matchesWon": 3,
+        "framesWon": 30,
+        "framesLost": 35
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      }
+    }
+  },
+  {
     "playerId": "1163611",
     "name": "Marieke de Boer",
     "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
@@ -1076,6 +1130,33 @@
         "matchesWon": null,
         "framesWon": null,
         "framesLost": null
+      }
+    }
+  },
+  {
+    "playerId": "16669231",
+    "name": "Dave Haig",
+    "url": "https://cuescore.com/player/Dave+Haig/16669231",
+    "mvp": "37.5%",
+    "participationRate": 87.5,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 6,
+        "matchesWon": 2,
+        "framesWon": 15,
+        "framesLost": 19
+      },
+      "9-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 4,
+        "framesLost": 5
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 2
       }
     }
   },
@@ -1107,33 +1188,6 @@
     }
   },
   {
-    "playerId": "45628627",
-    "name": "Yusuf Güzel",
-    "url": "https://cuescore.com/player/Yusuf+G%C3%BCzel/45628627",
-    "mvp": "33.3%",
-    "participationRate": 100,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 1,
-        "framesLost": 8
-      },
-      "9-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 3,
-        "framesWon": 19,
-        "framesLost": 14
-      },
-      "10-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 3,
-        "framesLost": 10
-      }
-    }
-  },
-  {
     "playerId": "1176705",
     "name": "Ali Isik",
     "url": "https://cuescore.com/player/Ali+Isik/1176705",
@@ -1161,23 +1215,23 @@
     }
   },
   {
-    "playerId": "75953749",
-    "name": "Ties Stief",
-    "url": "https://cuescore.com/player/Ties+Stief/75953749",
-    "mvp": "28.6%",
-    "participationRate": 87.5,
+    "playerId": "64409698",
+    "name": "Yulia Lukianchuk",
+    "url": "https://cuescore.com/player/Yulia+Lukianchuk/64409698",
+    "mvp": "33.3%",
+    "participationRate": 62.5,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 2,
-        "framesLost": 8
+        "matchesPlayed": 4,
+        "matchesWon": 1,
+        "framesWon": 10,
+        "framesLost": 14
       },
       "9-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 2,
-        "framesWon": 19,
-        "framesLost": 23
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 9,
+        "framesLost": 8
       },
       "10-Ball": {
         "matchesPlayed": null,
@@ -1188,29 +1242,29 @@
     }
   },
   {
-    "playerId": "16669231",
-    "name": "Dave Haig",
-    "url": "https://cuescore.com/player/Dave+Haig/16669231",
-    "mvp": "28.6%",
-    "participationRate": 85.7,
+    "playerId": "1187416",
+    "name": "Peter Van Unnik",
+    "url": "https://cuescore.com/player/Peter+Van+Unnik/1187416",
+    "mvp": "33.3%",
+    "participationRate": 62.5,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 6,
-        "matchesWon": 2,
-        "framesWon": 15,
-        "framesLost": 19
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 4,
-        "framesLost": 5
-      },
-      "10-Ball": {
         "matchesPlayed": null,
         "matchesWon": null,
         "framesWon": null,
         "framesLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": 4,
+        "matchesWon": 2,
+        "framesWon": 14,
+        "framesLost": 16
+      },
+      "10-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "framesWon": 6,
+        "framesLost": 10
       }
     }
   },
@@ -1242,29 +1296,83 @@
     }
   },
   {
+    "playerId": "32956834",
+    "name": "Gabor Szotsenyi",
+    "url": "https://cuescore.com/player/Gabor+Szotsenyi/32956834",
+    "mvp": "28.6%",
+    "participationRate": 75,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 3,
+        "matchesWon": 0,
+        "framesWon": 6,
+        "framesLost": 12
+      },
+      "9-Ball": {
+        "matchesPlayed": 4,
+        "matchesWon": 2,
+        "framesWon": 18,
+        "framesLost": 12
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      }
+    }
+  },
+  {
     "playerId": "61204711",
     "name": "Ilja Kozusnijs",
     "url": "https://cuescore.com/player/Ilja+Kozusnijs/61204711",
-    "mvp": "22.2%",
-    "participationRate": 83.3,
+    "mvp": "27.3%",
+    "participationRate": 85.7,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 5,
+        "matchesPlayed": 6,
         "matchesWon": 1,
-        "framesWon": 12,
-        "framesLost": 18
+        "framesWon": 14,
+        "framesLost": 22
       },
       "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 3,
-        "framesLost": 5
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 8,
+        "framesLost": 8
       },
       "10-Ball": {
         "matchesPlayed": 3,
         "matchesWon": 1,
         "framesWon": 11,
         "framesLost": 11
+      }
+    }
+  },
+  {
+    "playerId": "75953749",
+    "name": "Ties Stief",
+    "url": "https://cuescore.com/player/Ties+Stief/75953749",
+    "mvp": "25.0%",
+    "participationRate": 88.9,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "framesWon": 2,
+        "framesLost": 8
+      },
+      "9-Ball": {
+        "matchesPlayed": 6,
+        "matchesWon": 2,
+        "framesWon": 19,
+        "framesLost": 28
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
       }
     }
   },
@@ -1323,33 +1431,6 @@
     }
   },
   {
-    "playerId": "32956834",
-    "name": "Gabor Szotsenyi",
-    "url": "https://cuescore.com/player/Gabor+Szotsenyi/32956834",
-    "mvp": "16.7%",
-    "participationRate": 71.4,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 0,
-        "framesWon": 6,
-        "framesLost": 12
-      },
-      "9-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 1,
-        "framesWon": 13,
-        "framesLost": 12
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      }
-    }
-  },
-  {
     "playerId": "88620592",
     "name": "Kevin Neeft",
     "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
@@ -1380,7 +1461,7 @@
     "playerId": "7679696",
     "name": "Ray L",
     "url": "https://cuescore.com/player/Ray+L/7679696",
-    "mvp": "12.5%",
+    "mvp": "11.1%",
     "participationRate": 100,
     "stats": {
       "8-Ball": {
@@ -1390,10 +1471,10 @@
         "framesLost": null
       },
       "9-Ball": {
-        "matchesPlayed": 7,
+        "matchesPlayed": 8,
         "matchesWon": 1,
-        "framesWon": 20,
-        "framesLost": 34
+        "framesWon": 23,
+        "framesLost": 39
       },
       "10-Ball": {
         "matchesPlayed": 1,
@@ -1516,7 +1597,7 @@
     "name": "Jos Honkoop",
     "url": "https://cuescore.com/player/Jos+Honkoop/85446898",
     "mvp": "100.0%",
-    "participationRate": 42.9,
+    "participationRate": 37.5,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 2,
@@ -1543,7 +1624,7 @@
     "name": "Omar Bounoun",
     "url": "https://cuescore.com/player/Omar+Bounoun/1163582",
     "mvp": "100.0%",
-    "participationRate": 28.6,
+    "participationRate": 25,
     "stats": {
       "8-Ball": {
         "matchesPlayed": null,
@@ -1674,38 +1755,11 @@
     }
   },
   {
-    "playerId": "64409926",
-    "name": "Sjoerd van Heiningen",
-    "url": "https://cuescore.com/player/Sjoerd+van+Heiningen/64409926",
-    "mvp": "83.3%",
-    "participationRate": 57.1,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 2,
-        "framesWon": 8,
-        "framesLost": 1
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 3
-      },
-      "10-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 2,
-        "framesWon": 14,
-        "framesLost": 10
-      }
-    }
-  },
-  {
     "playerId": "82382911",
     "name": "Stefan van der Linden",
     "url": "https://cuescore.com/player/Stefan+van+der+Linden/82382911",
     "mvp": "80.0%",
-    "participationRate": 57.1,
+    "participationRate": 50,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 2,
@@ -1917,6 +1971,33 @@
     }
   },
   {
+    "playerId": "53251651",
+    "name": "Matthew Garcia Garcia",
+    "url": "https://cuescore.com/player/Matthew+Garcia+Garcia/53251651",
+    "mvp": "50.0%",
+    "participationRate": 50,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 3,
+        "matchesWon": 1,
+        "framesWon": 7,
+        "framesLost": 8
+      },
+      "9-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 2
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      }
+    }
+  },
+  {
     "playerId": "8034949",
     "name": "Michel van der Bilt",
     "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
@@ -1940,33 +2021,6 @@
         "matchesWon": 1,
         "framesWon": 5,
         "framesLost": 8
-      }
-    }
-  },
-  {
-    "playerId": "1559381",
-    "name": "Casper Caldecourt",
-    "url": "https://cuescore.com/player/Casper+Caldecourt/1559381",
-    "mvp": "50.0%",
-    "participationRate": 28.6,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 2
-      },
-      "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 1,
-        "framesLost": 5
       }
     }
   },
@@ -2002,7 +2056,7 @@
     "name": "Peter Nelis",
     "url": "https://cuescore.com/player/Peter+Nelis/25648762",
     "mvp": "50.0%",
-    "participationRate": 14.3,
+    "participationRate": 12.5,
     "stats": {
       "8-Ball": {
         "matchesPlayed": null,
@@ -2021,60 +2075,6 @@
         "matchesWon": 1,
         "framesWon": 5,
         "framesLost": 1
-      }
-    }
-  },
-  {
-    "playerId": "64409698",
-    "name": "Yulia Lukianchuk",
-    "url": "https://cuescore.com/player/Yulia+Lukianchuk/64409698",
-    "mvp": "40.0%",
-    "participationRate": 57.1,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 1,
-        "framesWon": 7,
-        "framesLost": 10
-      },
-      "9-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 1,
-        "framesWon": 9,
-        "framesLost": 8
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      }
-    }
-  },
-  {
-    "playerId": "1187416",
-    "name": "Peter Van Unnik",
-    "url": "https://cuescore.com/player/Peter+Van+Unnik/1187416",
-    "mvp": "40.0%",
-    "participationRate": 57.1,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 2,
-        "framesWon": 11,
-        "framesLost": 11
-      },
-      "10-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 6,
-        "framesLost": 10
       }
     }
   },
@@ -2133,87 +2133,6 @@
     }
   },
   {
-    "playerId": "63573565",
-    "name": "Alexey Kirillov",
-    "url": "https://cuescore.com/player/Alexey+Kirillov/63573565",
-    "mvp": "33.3%",
-    "participationRate": 42.9,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 1,
-        "framesWon": 4,
-        "framesLost": 4
-      },
-      "9-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 4,
-        "framesLost": 5
-      }
-    }
-  },
-  {
-    "playerId": "53251651",
-    "name": "Matthew Garcia Garcia",
-    "url": "https://cuescore.com/player/Matthew+Garcia+Garcia/53251651",
-    "mvp": "33.3%",
-    "participationRate": 42.9,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 3,
-        "framesLost": 8
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 2
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      }
-    }
-  },
-  {
-    "playerId": "46976365",
-    "name": "Dave Lanfermeijer",
-    "url": "https://cuescore.com/player/Dave+Lanfermeijer/46976365",
-    "mvp": "33.3%",
-    "participationRate": 42.9,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 1,
-        "framesWon": 9,
-        "framesLost": 13
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      }
-    }
-  },
-  {
     "playerId": "1176706",
     "name": "Laurens den Dulk",
     "url": "https://cuescore.com/player/Laurens+den+Dulk/1176706",
@@ -2268,6 +2187,33 @@
     }
   },
   {
+    "playerId": "1559381",
+    "name": "Casper Caldecourt",
+    "url": "https://cuescore.com/player/Casper+Caldecourt/1559381",
+    "mvp": "33.3%",
+    "participationRate": 37.5,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 8,
+        "framesLost": 7
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 1,
+        "framesLost": 5
+      }
+    }
+  },
+  {
     "playerId": "3126494",
     "name": "Alan Campbell",
     "url": "https://cuescore.com/player/Alan+Campbell/3126494",
@@ -2312,6 +2258,60 @@
         "matchesWon": 0,
         "framesWon": 3,
         "framesLost": 5
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      }
+    }
+  },
+  {
+    "playerId": "63573565",
+    "name": "Alexey Kirillov",
+    "url": "https://cuescore.com/player/Alexey+Kirillov/63573565",
+    "mvp": "25.0%",
+    "participationRate": 50,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 4,
+        "framesLost": 4
+      },
+      "9-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "framesWon": 7,
+        "framesLost": 10
+      }
+    }
+  },
+  {
+    "playerId": "46976365",
+    "name": "Dave Lanfermeijer",
+    "url": "https://cuescore.com/player/Dave+Lanfermeijer/46976365",
+    "mvp": "25.0%",
+    "participationRate": 50,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 3,
+        "framesLost": 4
+      },
+      "9-Ball": {
+        "matchesPlayed": 3,
+        "matchesWon": 1,
+        "framesWon": 9,
+        "framesLost": 13
       },
       "10-Ball": {
         "matchesPlayed": null,
@@ -2565,33 +2565,6 @@
     }
   },
   {
-    "playerId": "34168213",
-    "name": "Sela Klootwijk",
-    "url": "https://cuescore.com/player/Sela+Klootwijk/34168213",
-    "mvp": "0.0%",
-    "participationRate": 28.6,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 1,
-        "framesLost": 8
-      },
-      "9-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      }
-    }
-  },
-  {
     "playerId": "61800895",
     "name": "Suzanne van de Velde",
     "url": "https://cuescore.com/player/Suzanne+van+de+Velde/61800895",
@@ -2615,6 +2588,33 @@
         "matchesWon": 0,
         "framesWon": 1,
         "framesLost": 5
+      }
+    }
+  },
+  {
+    "playerId": "34168213",
+    "name": "Sela Klootwijk",
+    "url": "https://cuescore.com/player/Sela+Klootwijk/34168213",
+    "mvp": "0.0%",
+    "participationRate": 25,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "framesWon": 1,
+        "framesLost": 8
+      },
+      "9-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
       }
     }
   },
@@ -2646,33 +2646,6 @@
     }
   },
   {
-    "playerId": "1163924",
-    "name": "Ad Lachchi",
-    "url": "https://cuescore.com/player/Ad+Lachchi/1163924",
-    "mvp": "0.0%",
-    "participationRate": 14.3,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 4,
-        "framesLost": 5
-      }
-    }
-  },
-  {
     "playerId": "1161109",
     "name": "Lunik Rashrash",
     "url": "https://cuescore.com/player/Lunik+Rashrash/1161109",
@@ -2696,6 +2669,33 @@
         "matchesWon": null,
         "framesWon": null,
         "framesLost": null
+      }
+    }
+  },
+  {
+    "playerId": "1163924",
+    "name": "Ad Lachchi",
+    "url": "https://cuescore.com/player/Ad+Lachchi/1163924",
+    "mvp": "0.0%",
+    "participationRate": 12.5,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 4,
+        "framesLost": 5
       }
     }
   }
