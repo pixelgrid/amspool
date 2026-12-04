@@ -10380,7 +10380,7 @@ export default [
     "playerB": "Maan & de sterren",
     "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Maan+%2526+de+sterren/83759572",
-    "startTime": "2026-12-06T12:30:00Z",
+    "startTime": "2026-12-20T12:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
       "venueID": "1172427",
