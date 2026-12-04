@@ -592,7 +592,7 @@
           {
             "result": "W",
             "discipline": 8,
-            "date": "2026-10-27T20:06:07Z"
+            "date": "2026-10-27T20:06:00Z"
           },
           {
             "result": "L",
@@ -1165,11 +1165,6 @@
         },
         "lastFive": [
           {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-10-29T12:09:10Z"
-          },
-          {
             "result": "W",
             "discipline": 9,
             "date": "2026-10-29T12:11:45Z"
@@ -1188,6 +1183,11 @@
             "result": "W",
             "discipline": 9,
             "date": "2026-11-17T21:32:38Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-12-03T22:48:14Z"
           }
         ]
       },
@@ -1225,11 +1225,6 @@
         "lastFive": [
           {
             "result": "W",
-            "discipline": 8,
-            "date": "2026-10-08T19:38:46Z"
-          },
-          {
-            "result": "W",
             "discipline": 10,
             "date": "2026-10-08T22:01:23Z"
           },
@@ -1247,6 +1242,11 @@
             "result": "W",
             "discipline": 8,
             "date": "2026-11-12T21:12:03Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-03T21:04:46Z"
           }
         ]
       },
@@ -1340,6 +1340,11 @@
             "result": "L",
             "discipline": 8,
             "date": "2026-10-29T12:17:00Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-03T20:46:42Z"
           }
         ]
       },
@@ -1389,6 +1394,11 @@
             "result": "W",
             "discipline": 14,
             "date": "2026-11-17T21:24:37Z"
+          },
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-12-03T22:32:19Z"
           }
         ]
       }
@@ -2948,6 +2958,464 @@
   },
   {
     "position": 7,
+    "teamName": "Smoke ‘Em",
+    "teamId": 82590088,
+    "played": 9,
+    "wins": 3,
+    "losses": 4,
+    "ties": 2,
+    "points": 25,
+    "lastFive": [
+      {
+        "result": "W",
+        "opponent": "Mokumse zwendelaars",
+        "teamScore": 4,
+        "opponentScore": 2,
+        "date": "2026-10-19T18:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Team Volendam",
+        "teamScore": 1,
+        "opponentScore": 5,
+        "date": "2026-10-26T19:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "No ExCues",
+        "teamScore": 1,
+        "opponentScore": 5,
+        "date": "2026-11-12T19:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Royston Vasey Social Club",
+        "teamScore": 0,
+        "opponentScore": 6,
+        "date": "2026-11-16T19:00:00Z"
+      },
+      {
+        "result": "D",
+        "opponent": "Breaking Badly",
+        "teamScore": 3,
+        "opponentScore": 3,
+        "date": "2026-12-03T19:00:00Z"
+      }
+    ],
+    "games": [
+      {
+        "result": "W",
+        "opponent": "Cue Fighters",
+        "teamScore": 4,
+        "opponentScore": 2,
+        "date": "2026-09-14T18:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "The Pocketeers",
+        "teamScore": 2,
+        "opponentScore": 4,
+        "date": "2026-09-24T18:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "Rackless in Mokum",
+        "teamScore": 4,
+        "opponentScore": 2,
+        "date": "2026-09-28T18:00:00Z"
+      },
+      {
+        "result": "D",
+        "opponent": "@mokum",
+        "teamScore": 3,
+        "opponentScore": 3,
+        "date": "2026-10-08T18:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "Mokumse zwendelaars",
+        "teamScore": 4,
+        "opponentScore": 2,
+        "date": "2026-10-19T18:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Team Volendam",
+        "teamScore": 1,
+        "opponentScore": 5,
+        "date": "2026-10-26T19:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "No ExCues",
+        "teamScore": 1,
+        "opponentScore": 5,
+        "date": "2026-11-12T19:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Royston Vasey Social Club",
+        "teamScore": 0,
+        "opponentScore": 6,
+        "date": "2026-11-16T19:00:00Z"
+      },
+      {
+        "result": "D",
+        "opponent": "Breaking Badly",
+        "teamScore": 3,
+        "opponentScore": 3,
+        "date": "2026-12-03T19:00:00Z"
+      }
+    ],
+    "members": [
+      {
+        "playerId": 30252431,
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
+        "mvp": "0.0%",
+        "stats": {
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 3,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 15
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-09-14T20:21:32Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-09-24T20:43:19Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-10-26T21:10:06Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1163793,
+        "url": "https://cuescore.com/player/Roman+Oprinsen/1163793",
+        "name": "Roman Oprinsen",
+        "mvp": "42.9%",
+        "stats": {
+          "8-Ball": {
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "framesWon": 10,
+            "framesLost": 12
+          },
+          "Straightpool": {
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "pointsWon": 141,
+            "pointsLost": 115
+          },
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 4,
+            "framesLost": 5
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-09-24T20:01:34Z"
+          },
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-09-28T18:00:50Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-10-26T19:17:51Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-12T19:51:36Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-11-16T20:46:38Z"
+          }
+        ]
+      },
+      {
+        "playerId": 41435989,
+        "url": "https://cuescore.com/player/Floris+van+de+peppel/41435989",
+        "name": "Floris van de peppel",
+        "mvp": "33.3%",
+        "stats": {
+          "8-Ball": {
+            "matchesPlayed": 9,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 36
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-19T19:22:04Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-10-26T20:34:17Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-12T21:57:01Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-17T00:44:23Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-12-03T21:52:52Z"
+          }
+        ]
+      },
+      {
+        "playerId": 81549949,
+        "url": "https://cuescore.com/player/Martijn+de+Theye/81549949",
+        "name": "Martijn de Theye",
+        "mvp": "14.3%",
+        "stats": {
+          "8-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 6
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 5,
+            "matchesWon": 0,
+            "framesWon": 13,
+            "framesLost": 25
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-10-19T20:53:01Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-26T21:35:47Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-11-12T21:19:14Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-17T00:45:36Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-12-03T20:38:15Z"
+          }
+        ]
+      },
+      {
+        "playerId": 80951728,
+        "url": "https://cuescore.com/player/Omer+Ali/80951728",
+        "name": "Omer Ali",
+        "mvp": "72.7%",
+        "stats": {
+          "8-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 7
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "9-Ball": {
+            "matchesPlayed": 9,
+            "matchesWon": 7,
+            "framesWon": 49,
+            "framesLost": 34
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-10-19T20:21:17Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-10-26T20:34:21Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-11-12T19:44:27Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-11-16T20:44:21Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-12-03T20:38:15Z"
+          }
+        ]
+      },
+      {
+        "playerId": 82144759,
+        "url": "https://cuescore.com/player/Casper+Lopes+Cardozo/82144759",
+        "name": "Casper Lopes Cardozo",
+        "mvp": "62.5%",
+        "stats": {
+          "8-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 10,
+            "framesLost": 2
+          },
+          "Straightpool": {
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "pointsWon": 248,
+            "pointsLost": 252
+          },
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-10-19T18:57:12Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-11-12T19:06:40Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-11-16T18:37:19Z"
+          },
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-12-03T19:08:55Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-03T21:45:55Z"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "position": 8,
     "teamName": "Noord Boven t IJ 26/27",
     "teamId": 9200494,
     "played": 8,
@@ -3055,7 +3523,7 @@
         "playerId": 24669859,
         "name": "Mohammed Tawfeeq",
         "url": "https://cuescore.com/player/Mohammed+Tawfeeq/24669859",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -3076,17 +3544,17 @@
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         },
         "lastFive": [
           {
             "result": "L",
-            "discipline": 8,
-            "date": "2026-09-29T20:40:50Z"
+            "discipline": 10,
+            "date": "2026-10-06T22:04:00Z"
           },
           {
             "result": "L",
@@ -3385,13 +3853,18 @@
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 1,
             "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 10
+            "framesWon": 2,
+            "framesLost": 5
           }
         },
         "lastFive": [
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-09-22T22:03:03Z"
+          },
           {
             "result": "L",
             "discipline": 10,
@@ -3409,11 +3882,6 @@
           },
           {
             "result": "L",
-            "discipline": 10,
-            "date": "2026-10-06T22:04:23Z"
-          },
-          {
-            "result": "L",
             "discipline": 8,
             "date": "2026-10-27T20:31:28Z"
           }
@@ -3422,7 +3890,7 @@
     ]
   },
   {
-    "position": 8,
+    "position": 9,
     "teamName": "Lost & Found In Mokum",
     "teamId": 1176481,
     "played": 8,
@@ -3560,11 +4028,6 @@
         "lastFive": [
           {
             "result": "W",
-            "discipline": 8,
-            "date": "2026-09-22T22:03:03Z"
-          },
-          {
-            "result": "W",
             "discipline": 10,
             "date": "2026-09-22T22:03:45Z"
           },
@@ -3582,6 +4045,11 @@
             "result": "L",
             "discipline": 8,
             "date": "2026-11-16T21:25:06Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-12-03T21:04:46Z"
           }
         ]
       },
@@ -3619,11 +4087,6 @@
         "lastFive": [
           {
             "result": "L",
-            "discipline": 10,
-            "date": "2026-10-26T19:12:52Z"
-          },
-          {
-            "result": "L",
             "discipline": 8,
             "date": "2026-10-26T21:31:18Z"
           },
@@ -3641,6 +4104,11 @@
             "result": "L",
             "discipline": 8,
             "date": "2026-11-16T21:26:05Z"
+          },
+          {
+            "result": "W",
+            "discipline": 10,
+            "date": "2026-12-03T22:48:14Z"
           }
         ]
       },
@@ -3704,6 +4172,18 @@
         ]
       },
       {
+        "playerId": 2433921,
+        "url": "https://cuescore.com/player/Len+van+Hoogdalem/2433921",
+        "name": "Len van Hoogdalem",
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-12-03T20:46:42Z"
+          }
+        ]
+      },
+      {
         "playerId": 22649998,
         "url": "https://cuescore.com/player/Paul+Kunnil/22649998",
         "name": "Paul Kunnil",
@@ -3744,6 +4224,11 @@
             "result": "L",
             "discipline": 14,
             "date": "2026-11-09T22:10:20Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-12-03T22:32:19Z"
           }
         ]
       },
@@ -3868,7 +4353,7 @@
     ]
   },
   {
-    "position": 8,
+    "position": 9,
     "teamName": "Cue Fighters",
     "teamId": 29599939,
     "played": 9,
@@ -4375,121 +4860,128 @@
     ]
   },
   {
-    "position": 10,
-    "teamName": "Smoke ‘Em",
-    "teamId": 82590088,
-    "played": 8,
-    "wins": 3,
-    "losses": 4,
-    "ties": 1,
+    "position": 11,
+    "teamName": "Breaking Badly",
+    "teamId": 62160400,
+    "played": 9,
+    "wins": 1,
+    "losses": 6,
+    "ties": 2,
     "points": 22,
     "lastFive": [
       {
         "result": "D",
-        "opponent": "@mokum",
+        "opponent": "The Pocketeers",
         "teamScore": 3,
         "opponentScore": 3,
-        "date": "2026-10-08T18:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Mokumse zwendelaars",
-        "teamScore": 4,
-        "opponentScore": 2,
         "date": "2026-10-19T18:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Team Volendam",
-        "teamScore": 1,
-        "opponentScore": 5,
-        "date": "2026-10-26T19:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "No ExCues",
-        "teamScore": 1,
-        "opponentScore": 5,
-        "date": "2026-11-12T19:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Royston Vasey Social Club",
-        "teamScore": 0,
-        "opponentScore": 6,
-        "date": "2026-11-16T19:00:00Z"
-      }
-    ],
-    "games": [
-      {
-        "result": "W",
-        "opponent": "Cue Fighters",
-        "teamScore": 4,
-        "opponentScore": 2,
-        "date": "2026-09-14T18:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "The Pocketeers",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-09-24T18:00:00Z"
       },
       {
         "result": "W",
         "opponent": "Rackless in Mokum",
         "teamScore": 4,
         "opponentScore": 2,
-        "date": "2026-09-28T18:00:00Z"
+        "date": "2026-10-27T19:00:00Z"
       },
       {
-        "result": "D",
+        "result": "L",
         "opponent": "@mokum",
-        "teamScore": 3,
-        "opponentScore": 3,
-        "date": "2026-10-08T18:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Mokumse zwendelaars",
-        "teamScore": 4,
-        "opponentScore": 2,
-        "date": "2026-10-19T18:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Team Volendam",
-        "teamScore": 1,
-        "opponentScore": 5,
-        "date": "2026-10-26T19:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "No ExCues",
         "teamScore": 1,
         "opponentScore": 5,
         "date": "2026-11-12T19:00:00Z"
       },
       {
         "result": "L",
-        "opponent": "Royston Vasey Social Club",
-        "teamScore": 0,
-        "opponentScore": 6,
-        "date": "2026-11-16T19:00:00Z"
+        "opponent": "Mokumse zwendelaars",
+        "teamScore": 2,
+        "opponentScore": 4,
+        "date": "2026-11-17T19:00:00Z"
+      },
+      {
+        "result": "D",
+        "opponent": "Smoke ‘Em",
+        "teamScore": 3,
+        "opponentScore": 3,
+        "date": "2026-12-03T19:00:00Z"
+      }
+    ],
+    "games": [
+      {
+        "result": "L",
+        "opponent": "Lost & Found In Mokum",
+        "teamScore": 2,
+        "opponentScore": 4,
+        "date": "2026-09-14T18:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "NOORD GESTOORD",
+        "teamScore": 2,
+        "opponentScore": 4,
+        "date": "2026-09-22T18:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "No Pro's",
+        "teamScore": 2,
+        "opponentScore": 4,
+        "date": "2026-09-29T18:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Cue Fighters",
+        "teamScore": 2,
+        "opponentScore": 4,
+        "date": "2026-10-06T18:00:00Z"
+      },
+      {
+        "result": "D",
+        "opponent": "The Pocketeers",
+        "teamScore": 3,
+        "opponentScore": 3,
+        "date": "2026-10-19T18:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "Rackless in Mokum",
+        "teamScore": 4,
+        "opponentScore": 2,
+        "date": "2026-10-27T19:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "@mokum",
+        "teamScore": 1,
+        "opponentScore": 5,
+        "date": "2026-11-12T19:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Mokumse zwendelaars",
+        "teamScore": 2,
+        "opponentScore": 4,
+        "date": "2026-11-17T19:00:00Z"
+      },
+      {
+        "result": "D",
+        "opponent": "Smoke ‘Em",
+        "teamScore": 3,
+        "opponentScore": 3,
+        "date": "2026-12-03T19:00:00Z"
       }
     ],
     "members": [
       {
-        "playerId": 30252431,
-        "name": "Michelle Konynenberg-Harrison",
-        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
-        "mvp": "0.0%",
+        "playerId": 20948920,
+        "name": "🐆 Dominic B 🦞",
+        "url": "https://cuescore.com/player/%F0%9F%90%86+Dominic+B+%F0%9F%A6%9E/20948920",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 4,
+            "matchesWon": 0,
+            "framesWon": 11,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4498,53 +4990,69 @@
             "pointsLost": null
           },
           "9-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 12,
+            "framesLost": 7
+          },
+          "10-Ball": {
             "matchesPlayed": null,
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 0,
-            "framesWon": 5,
-            "framesLost": 15
           }
         },
         "lastFive": [
           {
             "result": "L",
-            "discipline": 10,
-            "date": "2026-09-14T20:21:32Z"
+            "discipline": 8,
+            "date": "2026-10-19T21:07:22Z"
           },
           {
             "result": "L",
-            "discipline": 10,
-            "date": "2026-09-24T20:43:19Z"
+            "discipline": 8,
+            "date": "2026-10-27T22:07:59Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-11-12T22:17:13Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-11-17T21:01:27Z"
           },
           {
             "result": "L",
-            "discipline": 10,
-            "date": "2026-10-26T21:10:06Z"
+            "discipline": 8,
+            "date": "2026-12-03T21:45:55Z"
           }
         ]
       },
       {
-        "playerId": 1163793,
-        "url": "https://cuescore.com/player/Roman+Oprinsen/1163793",
-        "name": "Roman Oprinsen",
-        "mvp": "42.9%",
+        "playerId": 31981621,
+        "url": "https://cuescore.com/player/Matt+Bodger/31981621",
+        "name": "Matt Bodger",
+        "lastFive": []
+      },
+      {
+        "playerId": 32966269,
+        "url": "https://cuescore.com/player/Andy+Fung/32966269",
+        "name": "Andy Fung",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 12
+            "matchesPlayed": 7,
+            "matchesWon": 2,
+            "framesWon": 24,
+            "framesLost": 28
           },
           "Straightpool": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "pointsWon": 141,
-            "pointsLost": 115
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 40,
+            "pointsLost": 50
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -4553,162 +5061,103 @@
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 5
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
           }
         },
         "lastFive": [
           {
             "result": "L",
             "discipline": 8,
-            "date": "2026-09-24T20:01:34Z"
-          },
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-09-28T18:00:50Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-10-26T19:17:51Z"
+            "date": "2026-11-12T21:12:03Z"
           },
           {
             "result": "L",
             "discipline": 8,
-            "date": "2026-11-12T19:51:36Z"
+            "date": "2026-11-17T21:01:16Z"
           },
           {
             "result": "L",
-            "discipline": 10,
-            "date": "2026-11-16T20:46:38Z"
+            "discipline": 8,
+            "date": "2026-11-17T22:36:06Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-12-03T19:08:55Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-03T21:52:52Z"
           }
         ]
       },
       {
-        "playerId": 41435989,
-        "url": "https://cuescore.com/player/Floris+van+de+peppel/41435989",
-        "name": "Floris van de peppel",
+        "playerId": 26027917,
+        "url": "https://cuescore.com/player/Matt+Penrice/26027917",
+        "name": "Matt Penrice",
         "mvp": "37.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 8,
-            "matchesWon": 3,
-            "framesWon": 24,
-            "framesLost": 31
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 2,
+            "matchesWon": 0,
+            "pointsWon": 64,
+            "pointsLost": 100
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-08T19:38:46Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-19T19:22:04Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-26T20:34:17Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-12T21:57:01Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-17T00:44:23Z"
-          }
-        ]
-      },
-      {
-        "playerId": 81549949,
-        "url": "https://cuescore.com/player/Martijn+de+Theye/81549949",
-        "name": "Martijn de Theye",
-        "mvp": "16.7%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 7,
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
             "framesLost": 6
           },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
           "10-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 0,
-            "framesWon": 12,
-            "framesLost": 20
+            "matchesPlayed": 5,
+            "matchesWon": 3,
+            "framesWon": 20,
+            "framesLost": 17
           }
         },
         "lastFive": [
           {
-            "result": "L",
+            "result": "W",
             "discipline": 10,
-            "date": "2026-10-08T22:01:23Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-10-19T20:53:01Z"
+            "date": "2026-10-19T21:03:39Z"
           },
           {
             "result": "W",
-            "discipline": 8,
-            "date": "2026-10-26T21:35:47Z"
+            "discipline": 10,
+            "date": "2026-10-27T22:47:28Z"
           },
           {
             "result": "L",
             "discipline": 10,
-            "date": "2026-11-12T21:19:14Z"
+            "date": "2026-11-12T20:53:49Z"
           },
           {
             "result": "L",
-            "discipline": 8,
-            "date": "2026-11-17T00:45:36Z"
+            "discipline": 14,
+            "date": "2026-11-17T21:21:07Z"
+          },
+          {
+            "result": "W",
+            "discipline": 10,
+            "date": "2026-12-03T20:38:15Z"
           }
         ]
       },
       {
-        "playerId": 80951728,
-        "url": "https://cuescore.com/player/Omer+Ali/80951728",
-        "name": "Omer Ali",
+        "playerId": 19517899,
+        "url": "https://cuescore.com/player/Greg+R/19517899",
+        "name": "Greg R",
         "mvp": "70.0%",
         "stats": {
           "8-Ball": {
@@ -4718,75 +5167,75 @@
             "framesLost": 7
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 125,
+            "pointsLost": 129
           },
           "9-Ball": {
-            "matchesPlayed": 8,
-            "matchesWon": 6,
-            "framesWon": 43,
-            "framesLost": 31
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 2
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 12
           }
         },
         "lastFive": [
           {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-10-19T17:59:11Z"
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-10-19T19:13:21Z"
           },
           {
-            "result": "L",
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-10-19T21:07:02Z"
+          },
+          {
+            "result": "W",
             "discipline": 8,
-            "date": "2026-10-19T20:21:17Z"
+            "date": "2026-10-27T22:05:56Z"
           },
           {
             "result": "L",
-            "discipline": 9,
-            "date": "2026-10-26T20:34:21Z"
+            "discipline": 14,
+            "date": "2026-11-12T19:05:08Z"
           },
           {
             "result": "W",
-            "discipline": 9,
-            "date": "2026-11-12T19:44:27Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-11-16T20:44:21Z"
+            "discipline": 10,
+            "date": "2026-11-17T22:06:35Z"
           }
         ]
       },
       {
-        "playerId": 82144759,
-        "url": "https://cuescore.com/player/Casper+Lopes+Cardozo/82144759",
-        "name": "Casper Lopes Cardozo",
-        "mvp": "50.0%",
+        "playerId": 6207976,
+        "url": "https://cuescore.com/player/Bence+Mih%C3%A1lka/6207976",
+        "name": "Bence Mihálka",
+        "mvp": "11.1%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 0
+            "matchesPlayed": 3,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 15
           },
           "Straightpool": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "pointsWon": 198,
-            "pointsLost": 212
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "pointsWon": 92,
+            "pointsLost": 89
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 4,
+            "matchesWon": 0,
+            "framesWon": 17,
+            "framesLost": 24
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -4798,35 +5247,35 @@
         "lastFive": [
           {
             "result": "L",
-            "discipline": 14,
-            "date": "2026-10-08T18:11:08Z"
-          },
-          {
-            "result": "W",
             "discipline": 8,
-            "date": "2026-10-08T21:10:38Z"
+            "date": "2026-10-19T18:16:06Z"
           },
           {
             "result": "W",
             "discipline": 14,
-            "date": "2026-10-19T18:57:12Z"
+            "date": "2026-10-27T22:06:51Z"
           },
           {
             "result": "L",
-            "discipline": 14,
-            "date": "2026-11-12T19:06:40Z"
+            "discipline": 9,
+            "date": "2026-10-27T23:23:15Z"
           },
           {
             "result": "L",
-            "discipline": 14,
-            "date": "2026-11-16T18:37:19Z"
+            "discipline": 8,
+            "date": "2026-11-12T20:24:38Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-12-03T20:38:15Z"
           }
         ]
       }
     ]
   },
   {
-    "position": 11,
+    "position": 12,
     "teamName": "Mokumse zwendelaars",
     "teamId": 84472585,
     "played": 8,
@@ -5287,7 +5736,7 @@
     ]
   },
   {
-    "position": 12,
+    "position": 13,
     "teamName": "No Pro's",
     "teamId": 30756547,
     "played": 8,
@@ -5554,12 +6003,12 @@
           {
             "result": "W",
             "discipline": 10,
-            "date": "2026-10-06T22:04:23Z"
+            "date": "2026-10-06T22:04:00Z"
           },
           {
             "result": "L",
             "discipline": 8,
-            "date": "2026-10-27T20:06:07Z"
+            "date": "2026-10-27T20:06:00Z"
           }
         ]
       },
@@ -5684,414 +6133,6 @@
             "result": "W",
             "discipline": 14,
             "date": "2026-11-17T20:41:44Z"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "position": 13,
-    "teamName": "Breaking Badly",
-    "teamId": 62160400,
-    "played": 8,
-    "wins": 1,
-    "losses": 6,
-    "ties": 1,
-    "points": 19,
-    "lastFive": [
-      {
-        "result": "L",
-        "opponent": "Cue Fighters",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-10-06T18:00:00Z"
-      },
-      {
-        "result": "D",
-        "opponent": "The Pocketeers",
-        "teamScore": 3,
-        "opponentScore": 3,
-        "date": "2026-10-19T18:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Rackless in Mokum",
-        "teamScore": 4,
-        "opponentScore": 2,
-        "date": "2026-10-27T19:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "@mokum",
-        "teamScore": 1,
-        "opponentScore": 5,
-        "date": "2026-11-12T19:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Mokumse zwendelaars",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-11-17T19:00:00Z"
-      }
-    ],
-    "games": [
-      {
-        "result": "L",
-        "opponent": "Lost & Found In Mokum",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-09-14T18:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "NOORD GESTOORD",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-09-22T18:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "No Pro's",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-09-29T18:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Cue Fighters",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-10-06T18:00:00Z"
-      },
-      {
-        "result": "D",
-        "opponent": "The Pocketeers",
-        "teamScore": 3,
-        "opponentScore": 3,
-        "date": "2026-10-19T18:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Rackless in Mokum",
-        "teamScore": 4,
-        "opponentScore": 2,
-        "date": "2026-10-27T19:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "@mokum",
-        "teamScore": 1,
-        "opponentScore": 5,
-        "date": "2026-11-12T19:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Mokumse zwendelaars",
-        "teamScore": 2,
-        "opponentScore": 4,
-        "date": "2026-11-17T19:00:00Z"
-      }
-    ],
-    "members": [
-      {
-        "playerId": 20948920,
-        "name": "🐆 Dominic B 🦞",
-        "url": "https://cuescore.com/player/%F0%9F%90%86+Dominic+B+%F0%9F%A6%9E/20948920",
-        "mvp": "40.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 0,
-            "framesWon": 9,
-            "framesLost": 15
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 7
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-06T22:21:58Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-19T21:07:22Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-27T22:07:59Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-11-12T22:17:13Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-11-17T21:01:27Z"
-          }
-        ]
-      },
-      {
-        "playerId": 31981621,
-        "url": "https://cuescore.com/player/Matt+Bodger/31981621",
-        "name": "Matt Bodger",
-        "lastFive": []
-      },
-      {
-        "playerId": 32966269,
-        "url": "https://cuescore.com/player/Andy+Fung/32966269",
-        "name": "Andy Fung",
-        "mvp": "16.7%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 1,
-            "framesWon": 19,
-            "framesLost": 28
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-09-22T21:09:49Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-09-29T18:07:34Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-12T21:12:03Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-17T21:01:16Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-17T22:36:06Z"
-          }
-        ]
-      },
-      {
-        "playerId": 26027917,
-        "url": "https://cuescore.com/player/Matt+Penrice/26027917",
-        "name": "Matt Penrice",
-        "mvp": "28.6%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 64,
-            "pointsLost": 100
-          },
-          "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 6
-          },
-          "10-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 2,
-            "framesWon": 15,
-            "framesLost": 16
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-10-06T22:21:24Z"
-          },
-          {
-            "result": "W",
-            "discipline": 10,
-            "date": "2026-10-19T21:03:39Z"
-          },
-          {
-            "result": "W",
-            "discipline": 10,
-            "date": "2026-10-27T22:47:28Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-11-12T20:53:49Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-11-17T21:21:07Z"
-          }
-        ]
-      },
-      {
-        "playerId": 19517899,
-        "url": "https://cuescore.com/player/Greg+R/19517899",
-        "name": "Greg R",
-        "mvp": "70.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 7
-          },
-          "Straightpool": {
-            "matchesPlayed": 3,
-            "matchesWon": 1,
-            "pointsWon": 125,
-            "pointsLost": 129
-          },
-          "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 2
-          },
-          "10-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 20,
-            "framesLost": 12
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-10-19T19:13:21Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-10-19T21:07:02Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-27T22:05:56Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-11-12T19:05:08Z"
-          },
-          {
-            "result": "W",
-            "discipline": 10,
-            "date": "2026-11-17T22:06:35Z"
-          }
-        ]
-      },
-      {
-        "playerId": 6207976,
-        "url": "https://cuescore.com/player/Bence+Mih%C3%A1lka/6207976",
-        "name": "Bence Mihálka",
-        "mvp": "12.5%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 15
-          },
-          "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "pointsWon": 92,
-            "pointsLost": 89
-          },
-          "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 0,
-            "framesWon": 14,
-            "framesLost": 18
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-09-29T21:35:22Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-19T18:16:06Z"
-          },
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-10-27T22:06:51Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-10-27T23:23:15Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-12T20:24:38Z"
           }
         ]
       }
