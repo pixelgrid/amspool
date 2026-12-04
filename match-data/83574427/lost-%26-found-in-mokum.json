@@ -730,14 +730,14 @@
   {
     "discipline": 3,
     "raceTo": "6",
-    "status": "waiting",
+    "status": "finished",
     "playerA": "Anthony Amico",
     "playerB": "Paul Kunnil",
-    "scoreA": "0",
-    "scoreB": "0",
+    "scoreA": "6",
+    "scoreB": "1",
     "runoutsA": "0",
     "runoutsB": "0",
-    "winner": 0,
+    "winner": 1,
     "matchId": "88257076",
     "parentId": "88255633"
   },
