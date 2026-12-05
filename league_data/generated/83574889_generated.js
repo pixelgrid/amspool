@@ -609,6 +609,38 @@ export default [
         }
       },
       {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
+          }
+        }
+      },
+      {
         "playerId": 1161617,
         "url": "https://cuescore.com/player/Dennis+Niemeijer/1161617",
         "name": "Dennis Niemeijer"
@@ -2301,6 +2333,38 @@ export default [
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
           }
         }
       },
@@ -4004,6 +4068,38 @@ export default [
         }
       },
       {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
+          }
+        }
+      },
+      {
         "playerId": 1161617,
         "url": "https://cuescore.com/player/Dennis+Niemeijer/1161617",
         "name": "Dennis Niemeijer"
@@ -4854,6 +4950,38 @@ export default [
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
           }
         }
       },
@@ -7340,6 +7468,38 @@ export default [
         }
       },
       {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
+          }
+        }
+      },
+      {
         "playerId": 1161617,
         "url": "https://cuescore.com/player/Dennis+Niemeijer/1161617",
         "name": "Dennis Niemeijer"
@@ -7724,6 +7884,38 @@ export default [
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
           }
         }
       },
@@ -10158,6 +10350,38 @@ export default [
         }
       },
       {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
+          }
+        }
+      },
+      {
         "playerId": 1161617,
         "url": "https://cuescore.com/player/Dennis+Niemeijer/1161617",
         "name": "Dennis Niemeijer"
@@ -10903,6 +11127,38 @@ export default [
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
           }
         }
       },
@@ -12964,6 +13220,38 @@ export default [
         }
       },
       {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
+          }
+        }
+      },
+      {
         "playerId": 1161617,
         "url": "https://cuescore.com/player/Dennis+Niemeijer/1161617",
         "name": "Dennis Niemeijer"
@@ -14275,6 +14563,38 @@ export default [
         }
       },
       {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
+          }
+        }
+      },
+      {
         "playerId": 1161617,
         "url": "https://cuescore.com/player/Dennis+Niemeijer/1161617",
         "name": "Dennis Niemeijer"
@@ -15545,6 +15865,38 @@ export default [
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
           }
         }
       },
@@ -17702,6 +18054,38 @@ export default [
         }
       },
       {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
+          }
+        }
+      },
+      {
         "playerId": 1161617,
         "url": "https://cuescore.com/player/Dennis+Niemeijer/1161617",
         "name": "Dennis Niemeijer"
@@ -18022,6 +18406,38 @@ export default [
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
           }
         }
       },
@@ -20791,6 +21207,38 @@ export default [
             "matchesWon": null,
             "framesWon": null,
             "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1163597,
+        "url": "https://cuescore.com/player/Danny+Pietersz/1163597",
+        "name": "Danny Pietersz",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 5
           }
         }
       },
