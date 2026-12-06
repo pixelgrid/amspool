@@ -1333,6 +1333,11 @@ export default [
         }
       },
       {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
+      },
+      {
         "playerId": 1187397,
         "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
         "name": "Timothy Voortman",
@@ -1741,6 +1746,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
       },
       {
         "playerId": 1187397,
@@ -4284,6 +4294,11 @@ export default [
         }
       },
       {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
+      },
+      {
         "playerId": 1187397,
         "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
         "name": "Timothy Voortman",
@@ -5151,6 +5166,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
       },
       {
         "playerId": 1187397,
@@ -6913,6 +6933,11 @@ export default [
         }
       },
       {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
+      },
+      {
         "playerId": 1187397,
         "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
         "name": "Timothy Voortman",
@@ -8563,6 +8588,11 @@ export default [
         }
       },
       {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
+      },
+      {
         "playerId": 1187397,
         "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
         "name": "Timothy Voortman",
@@ -9587,6 +9617,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
       },
       {
         "playerId": 1187397,
@@ -11828,6 +11863,11 @@ export default [
         }
       },
       {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
+      },
+      {
         "playerId": 1187397,
         "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
         "name": "Timothy Voortman",
@@ -12263,6 +12303,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
       },
       {
         "playerId": 1187397,
@@ -15076,6 +15121,11 @@ export default [
         }
       },
       {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
+      },
+      {
         "playerId": 1187397,
         "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
         "name": "Timothy Voortman",
@@ -15604,6 +15654,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
       },
       {
         "playerId": 1187397,
@@ -17774,6 +17829,11 @@ export default [
         }
       },
       {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
+      },
+      {
         "playerId": 1187397,
         "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
         "name": "Timothy Voortman",
@@ -19083,6 +19143,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
       },
       {
         "playerId": 1187397,
@@ -20470,6 +20535,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker"
       },
       {
         "playerId": 1187397,
