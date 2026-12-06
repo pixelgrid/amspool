@@ -411,6 +411,780 @@
   },
   {
     "position": 2,
+    "teamName": "The N-Joyable Basterds",
+    "teamId": 47819962,
+    "played": 5,
+    "wins": 3,
+    "losses": 2,
+    "ties": 0,
+    "points": 23,
+    "lastFive": [
+      {
+        "result": "W",
+        "opponent": "Beetie Skwiez",
+        "teamScore": 6,
+        "opponentScore": 1,
+        "date": "2026-09-27T11:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "GO Customs 2",
+        "teamScore": 3,
+        "opponentScore": 4,
+        "date": "2026-10-04T11:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Infinity BiedieBiedie",
+        "teamScore": 2,
+        "opponentScore": 5,
+        "date": "2026-10-25T12:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "De Sjoel 99",
+        "teamScore": 5,
+        "opponentScore": 2,
+        "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "N-Joyriders",
+        "teamScore": 4,
+        "opponentScore": 3,
+        "date": "2026-12-06T12:00:00Z"
+      }
+    ],
+    "games": [
+      {
+        "result": "W",
+        "opponent": "Beetie Skwiez",
+        "teamScore": 6,
+        "opponentScore": 1,
+        "date": "2026-09-27T11:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "GO Customs 2",
+        "teamScore": 3,
+        "opponentScore": 4,
+        "date": "2026-10-04T11:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Infinity BiedieBiedie",
+        "teamScore": 2,
+        "opponentScore": 5,
+        "date": "2026-10-25T12:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "De Sjoel 99",
+        "teamScore": 5,
+        "opponentScore": 2,
+        "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "N-Joyriders",
+        "teamScore": 4,
+        "opponentScore": 3,
+        "date": "2026-12-06T12:00:00Z"
+      }
+    ],
+    "members": [
+      {
+        "playerId": 1176676,
+        "name": "Kim Uytenbogaardt",
+        "url": "https://cuescore.com/player/Kim+Uytenbogaardt/1176676",
+        "mvp": "85.7%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 21,
+            "framesLost": 13
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 20,
+            "pointsLost": 75
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-04T16:09:52Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-10-25T22:56:00Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-10-25T23:03:00Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-11-22T20:25:49Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-11-22T20:25:56Z"
+          }
+        ]
+      },
+      {
+        "playerId": 56566297,
+        "url": "https://cuescore.com/player/Michael+Matschewsky/56566297",
+        "name": "Michael Matschewsky",
+        "mvp": "40.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 9,
+            "framesLost": 3
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 6
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 68,
+            "pointsLost": 75
+          },
+          "10-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 0,
+            "framesWon": 10,
+            "framesLost": 16
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-09-27T11:34:14Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-10-04T15:55:07Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-10-04T16:12:48Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-25T23:00:00Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-12-06T12:59:58Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1162017,
+        "url": "https://cuescore.com/player/Bas+Scheffers/1162017",
+        "name": "Bas Scheffers",
+        "mvp": "60.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 4,
+            "matchesWon": 2,
+            "framesWon": 29,
+            "framesLost": 32
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 2
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-09-27T11:32:56Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-04T15:53:38Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-10-25T22:58:00Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-11-22T20:24:12Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-12-06T12:59:23Z"
+          }
+        ]
+      },
+      {
+        "playerId": 9202997,
+        "url": "https://cuescore.com/player/Michael+kerck/9202997",
+        "name": "Michael kerck",
+        "mvp": "25.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 4,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": 4,
+            "matchesWon": 1,
+            "framesWon": 18,
+            "framesLost": 21
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "framesWon": 13,
+            "framesLost": 23
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-10-25T23:05:00Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-22T20:24:56Z"
+          },
+          {
+            "result": "W",
+            "discipline": 10,
+            "date": "2026-11-22T20:25:08Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-12-06T12:59:25Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-12-06T15:07:43Z"
+          }
+        ]
+      },
+      {
+        "playerId": 26729542,
+        "url": "https://cuescore.com/player/Alex+Bakker/26729542",
+        "name": "Alex Bakker",
+        "lastFive": []
+      },
+      {
+        "playerId": 1160289,
+        "url": "https://cuescore.com/player/Richard+Hesling/1160289",
+        "name": "Richard Hesling",
+        "lastFive": []
+      },
+      {
+        "playerId": 1160337,
+        "url": "https://cuescore.com/player/Martin+Hielkema/1160337",
+        "name": "Martin Hielkema",
+        "mvp": "60.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 6
+          },
+          "Straightpool": {
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "pointsWon": 200,
+            "pointsLost": 168
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-09-27T13:32:25Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-10-04T15:54:35Z"
+          },
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-11-22T20:25:19Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-06T12:59:54Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-12-06T15:04:33Z"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "position": 3,
+    "teamName": "De Sjoel 99",
+    "teamId": 1267024,
+    "played": 4,
+    "wins": 3,
+    "losses": 1,
+    "ties": 0,
+    "points": 22,
+    "lastFive": [
+      {
+        "result": "W",
+        "opponent": "N-Joyriders",
+        "teamScore": 7,
+        "opponentScore": 0,
+        "date": "2026-09-27T11:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "Nog 1tje dan",
+        "teamScore": 5,
+        "opponentScore": 2,
+        "date": "2026-10-25T12:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "The N-Joyable Basterds",
+        "teamScore": 2,
+        "opponentScore": 5,
+        "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "GO Customs 2",
+        "teamScore": 5,
+        "opponentScore": 2,
+        "date": "2026-12-06T12:00:00Z"
+      }
+    ],
+    "games": [
+      {
+        "result": "W",
+        "opponent": "N-Joyriders",
+        "teamScore": 7,
+        "opponentScore": 0,
+        "date": "2026-09-27T11:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "Nog 1tje dan",
+        "teamScore": 5,
+        "opponentScore": 2,
+        "date": "2026-10-25T12:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "The N-Joyable Basterds",
+        "teamScore": 2,
+        "opponentScore": 5,
+        "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "GO Customs 2",
+        "teamScore": 5,
+        "opponentScore": 2,
+        "date": "2026-12-06T12:00:00Z"
+      }
+    ],
+    "members": [
+      {
+        "playerId": 1162054,
+        "name": "Jeroen van Spronsen",
+        "url": "https://cuescore.com/player/Jeroen+van+Spronsen/1162054",
+        "mvp": "66.7%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
+          },
+          "Straightpool": {
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "pointsWon": 261,
+            "pointsLost": 234
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-10-25T15:00:12Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-11-22T20:24:56Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-11-22T20:25:19Z"
+          },
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-12-06T13:31:30Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-12-06T19:27:20Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1161998,
+        "url": "https://cuescore.com/player/Djay+Latuputty/1161998",
+        "name": "Djay Latuputty",
+        "mvp": "100.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 3
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-09-27T11:48:55Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1161241,
+        "url": "https://cuescore.com/player/Kevin+Jansen/1161241",
+        "name": "Kevin Jansen",
+        "mvp": "100.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 9
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 1
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 10,
+            "date": "2026-09-27T11:49:00Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-25T12:11:16Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-25T13:33:27Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-06T13:31:20Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-06T13:32:37Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1160291,
+        "url": "https://cuescore.com/player/Mozes+Leeflang/1160291",
+        "name": "Mozes Leeflang",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 25,
+            "framesLost": 21
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 13,
+            "framesLost": 8
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-10-25T18:18:00Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-11-22T20:24:12Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-22T20:25:49Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-12-06T14:02:45Z"
+          },
+          {
+            "result": "W",
+            "discipline": 10,
+            "date": "2026-12-06T19:27:28Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1162349,
+        "url": "https://cuescore.com/player/Robin+Hospers/1162349",
+        "name": "Robin Hospers",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 13,
+            "framesLost": 14
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 7,
+            "framesLost": 8
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-09-27T11:48:44Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-11-22T20:25:08Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-11-22T20:25:56Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1163715,
+        "url": "https://cuescore.com/player/Jacob+Siemaszko/1163715",
+        "name": "Jacob Siemaszko",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 13,
+            "framesLost": 16
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-09-27T11:48:58Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-10-25T12:10:40Z"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "position": 4,
     "teamName": "Nog 1tje dan",
     "teamId": 30886165,
     "played": 5,
@@ -861,14 +1635,14 @@
     ]
   },
   {
-    "position": 3,
+    "position": 5,
     "teamName": "GO Customs 2",
     "teamId": 17437813,
-    "played": 4,
+    "played": 5,
     "wins": 2,
-    "losses": 2,
+    "losses": 3,
     "ties": 0,
-    "points": 18,
+    "points": 20,
     "lastFive": [
       {
         "result": "L",
@@ -897,6 +1671,13 @@
         "teamScore": 3,
         "opponentScore": 4,
         "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "De Sjoel 99",
+        "teamScore": 2,
+        "opponentScore": 5,
+        "date": "2026-12-06T12:00:00Z"
       }
     ],
     "games": [
@@ -927,6 +1708,13 @@
         "teamScore": 3,
         "opponentScore": 4,
         "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "De Sjoel 99",
+        "teamScore": 2,
+        "opponentScore": 5,
+        "date": "2026-12-06T12:00:00Z"
       }
     ],
     "members": [
@@ -943,10 +1731,10 @@
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 6,
-            "framesWon": 54,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 8,
+            "framesWon": 72,
+            "framesLost": 46
           },
           "8-Ball": {
             "matchesPlayed": null,
@@ -971,11 +1759,6 @@
           {
             "result": "W",
             "discipline": 9,
-            "date": "2026-10-04T16:10:43Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
             "date": "2026-10-25T16:02:44Z"
           },
           {
@@ -992,6 +1775,11 @@
             "result": "W",
             "discipline": 9,
             "date": "2026-12-06T14:02:45Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-12-06T19:27:20Z"
           }
         ]
       },
@@ -999,7 +1787,7 @@
         "playerId": 1161317,
         "url": "https://cuescore.com/player/Arno+Brouwer/1161317",
         "name": "Arno Brouwer",
-        "mvp": "60.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -1008,10 +1796,10 @@
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 15
+            "framesWon": 20,
+            "framesLost": 22
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -1020,18 +1808,13 @@
             "pointsLost": 75
           },
           "10-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
             "framesWon": 8,
-            "framesLost": 7
+            "framesLost": 15
           }
         },
         "lastFive": [
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-09-27T16:10:41Z"
-          },
           {
             "result": "W",
             "discipline": 10,
@@ -1051,6 +1834,11 @@
             "result": "L",
             "discipline": 8,
             "date": "2026-12-06T13:31:20Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-12-06T19:27:28Z"
           }
         ]
       },
@@ -1156,7 +1944,7 @@
         "playerId": 1161679,
         "url": "https://cuescore.com/player/Otman+Acharrat/1161679",
         "name": "Otman Acharrat",
-        "mvp": "80.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -1165,16 +1953,16 @@
             "framesLost": 6
           },
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 7,
-            "framesLost": 3
+            "framesWon": 9,
+            "framesLost": 10
           },
           "Straightpool": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 2,
-            "pointsWon": 214,
-            "pointsLost": 146
+            "pointsWon": 252,
+            "pointsLost": 221
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -1208,752 +1996,6 @@
             "result": "L",
             "discipline": 8,
             "date": "2026-12-06T13:32:37Z"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "position": 4,
-    "teamName": "The N-Joyable Basterds",
-    "teamId": 47819962,
-    "played": 4,
-    "wins": 2,
-    "losses": 2,
-    "ties": 0,
-    "points": 18,
-    "lastFive": [
-      {
-        "result": "W",
-        "opponent": "Beetie Skwiez",
-        "teamScore": 6,
-        "opponentScore": 1,
-        "date": "2026-09-27T11:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "GO Customs 2",
-        "teamScore": 3,
-        "opponentScore": 4,
-        "date": "2026-10-04T11:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Infinity BiedieBiedie",
-        "teamScore": 2,
-        "opponentScore": 5,
-        "date": "2026-10-25T12:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "De Sjoel 99",
-        "teamScore": 5,
-        "opponentScore": 2,
-        "date": "2026-11-22T12:00:00Z"
-      }
-    ],
-    "games": [
-      {
-        "result": "W",
-        "opponent": "Beetie Skwiez",
-        "teamScore": 6,
-        "opponentScore": 1,
-        "date": "2026-09-27T11:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "GO Customs 2",
-        "teamScore": 3,
-        "opponentScore": 4,
-        "date": "2026-10-04T11:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Infinity BiedieBiedie",
-        "teamScore": 2,
-        "opponentScore": 5,
-        "date": "2026-10-25T12:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "De Sjoel 99",
-        "teamScore": 5,
-        "opponentScore": 2,
-        "date": "2026-11-22T12:00:00Z"
-      }
-    ],
-    "members": [
-      {
-        "playerId": 1176676,
-        "name": "Kim Uytenbogaardt",
-        "url": "https://cuescore.com/player/Kim+Uytenbogaardt/1176676",
-        "mvp": "85.7%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 9
-          },
-          "8-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 13
-          },
-          "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "pointsWon": 20,
-            "pointsLost": 75
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-04T16:09:52Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-10-25T22:56:00Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-10-25T23:03:00Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-11-22T20:25:49Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-11-22T20:25:56Z"
-          }
-        ]
-      },
-      {
-        "playerId": 56566297,
-        "url": "https://cuescore.com/player/Michael+Matschewsky/56566297",
-        "name": "Michael Matschewsky",
-        "mvp": "25.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 7,
-            "framesLost": 6
-          },
-          "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "pointsWon": 68,
-            "pointsLost": 75
-          },
-          "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "framesWon": 10,
-            "framesLost": 16
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-09-27T11:34:14Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-10-04T15:55:07Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-10-04T16:12:48Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-25T23:00:00Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-12-06T12:59:58Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1162017,
-        "url": "https://cuescore.com/player/Bas+Scheffers/1162017",
-        "name": "Bas Scheffers",
-        "mvp": "50.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 1,
-            "framesWon": 20,
-            "framesLost": 24
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 7,
-            "framesLost": 2
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-09-27T11:32:56Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-04T15:53:38Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-10-25T22:58:00Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-11-22T20:24:12Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-12-06T12:59:23Z"
-          }
-        ]
-      },
-      {
-        "playerId": 9202997,
-        "url": "https://cuescore.com/player/Michael+kerck/9202997",
-        "name": "Michael kerck",
-        "mvp": "33.3%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 9
-          },
-          "8-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 14
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 15
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-10-25T23:05:00Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-22T20:24:56Z"
-          },
-          {
-            "result": "W",
-            "discipline": 10,
-            "date": "2026-11-22T20:25:08Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-12-06T12:59:25Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-12-06T15:07:43Z"
-          }
-        ]
-      },
-      {
-        "playerId": 26729542,
-        "url": "https://cuescore.com/player/Alex+Bakker/26729542",
-        "name": "Alex Bakker",
-        "lastFive": []
-      },
-      {
-        "playerId": 1160289,
-        "url": "https://cuescore.com/player/Richard+Hesling/1160289",
-        "name": "Richard Hesling",
-        "lastFive": []
-      },
-      {
-        "playerId": 1160337,
-        "url": "https://cuescore.com/player/Martin+Hielkema/1160337",
-        "name": "Martin Hielkema",
-        "mvp": "66.7%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 6,
-            "framesLost": 9
-          },
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "pointsWon": 150,
-            "pointsLost": 93
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-09-27T13:32:25Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-10-04T15:54:35Z"
-          },
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-11-22T20:25:19Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-12-06T12:59:54Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-12-06T15:04:33Z"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "position": 5,
-    "teamName": "De Sjoel 99",
-    "teamId": 1267024,
-    "played": 3,
-    "wins": 2,
-    "losses": 1,
-    "ties": 0,
-    "points": 16,
-    "lastFive": [
-      {
-        "result": "W",
-        "opponent": "N-Joyriders",
-        "teamScore": 7,
-        "opponentScore": 0,
-        "date": "2026-09-27T11:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Nog 1tje dan",
-        "teamScore": 5,
-        "opponentScore": 2,
-        "date": "2026-10-25T12:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "The N-Joyable Basterds",
-        "teamScore": 2,
-        "opponentScore": 5,
-        "date": "2026-11-22T12:00:00Z"
-      }
-    ],
-    "games": [
-      {
-        "result": "W",
-        "opponent": "N-Joyriders",
-        "teamScore": 7,
-        "opponentScore": 0,
-        "date": "2026-09-27T11:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Nog 1tje dan",
-        "teamScore": 5,
-        "opponentScore": 2,
-        "date": "2026-10-25T12:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "The N-Joyable Basterds",
-        "teamScore": 2,
-        "opponentScore": 5,
-        "date": "2026-11-22T12:00:00Z"
-      }
-    ],
-    "members": [
-      {
-        "playerId": 1162054,
-        "name": "Jeroen van Spronsen",
-        "url": "https://cuescore.com/player/Jeroen+van+Spronsen/1162054",
-        "mvp": "75.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 7,
-            "framesLost": 5
-          },
-          "Straightpool": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "pointsWon": 186,
-            "pointsLost": 196
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-09-27T11:48:51Z"
-          },
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-10-25T15:00:12Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-11-22T20:24:56Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-11-22T20:25:19Z"
-          },
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-12-06T13:31:30Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1161998,
-        "url": "https://cuescore.com/player/Djay+Latuputty/1161998",
-        "name": "Djay Latuputty",
-        "mvp": "100.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 7,
-            "framesLost": 3
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-09-27T11:48:55Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1161241,
-        "url": "https://cuescore.com/player/Kevin+Jansen/1161241",
-        "name": "Kevin Jansen",
-        "mvp": "100.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 5
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 8,
-            "framesLost": 1
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 10,
-            "date": "2026-09-27T11:49:00Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-25T12:11:16Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-25T13:33:27Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-12-06T13:31:20Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-12-06T13:32:37Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1160291,
-        "url": "https://cuescore.com/player/Mozes+Leeflang/1160291",
-        "name": "Mozes Leeflang",
-        "mvp": "50.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 12
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 5,
-            "framesLost": 7
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 5,
-            "framesLost": 8
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-10-25T12:10:00Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-10-25T18:18:00Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-11-22T20:24:12Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-22T20:25:49Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-12-06T14:02:45Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1162349,
-        "url": "https://cuescore.com/player/Robin+Hospers/1162349",
-        "name": "Robin Hospers",
-        "mvp": "33.3%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 14
-          },
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 7,
-            "framesLost": 8
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-09-27T11:48:44Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-11-22T20:25:08Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-11-22T20:25:56Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1163715,
-        "url": "https://cuescore.com/player/Jacob+Siemaszko/1163715",
-        "name": "Jacob Siemaszko",
-        "mvp": "50.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 16
-          },
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-09-27T11:48:58Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-10-25T12:10:40Z"
           }
         ]
       }
@@ -2333,6 +2375,427 @@
   },
   {
     "position": 7,
+    "teamName": "N-Joyriders",
+    "teamId": 1172479,
+    "played": 4,
+    "wins": 1,
+    "losses": 3,
+    "ties": 0,
+    "points": 9,
+    "lastFive": [
+      {
+        "result": "L",
+        "opponent": "De Sjoel 99",
+        "teamScore": 0,
+        "opponentScore": 7,
+        "date": "2026-09-27T11:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "Beetie Skwiez",
+        "teamScore": 4,
+        "opponentScore": 3,
+        "date": "2026-10-17T11:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Nog 1tje dan",
+        "teamScore": 1,
+        "opponentScore": 6,
+        "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "The N-Joyable Basterds",
+        "teamScore": 3,
+        "opponentScore": 4,
+        "date": "2026-12-06T12:00:00Z"
+      }
+    ],
+    "games": [
+      {
+        "result": "L",
+        "opponent": "De Sjoel 99",
+        "teamScore": 0,
+        "opponentScore": 7,
+        "date": "2026-09-27T11:00:00Z"
+      },
+      {
+        "result": "W",
+        "opponent": "Beetie Skwiez",
+        "teamScore": 4,
+        "opponentScore": 3,
+        "date": "2026-10-17T11:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "Nog 1tje dan",
+        "teamScore": 1,
+        "opponentScore": 6,
+        "date": "2026-11-22T12:00:00Z"
+      },
+      {
+        "result": "L",
+        "opponent": "The N-Joyable Basterds",
+        "teamScore": 3,
+        "opponentScore": 4,
+        "date": "2026-12-06T12:00:00Z"
+      }
+    ],
+    "members": [
+      {
+        "playerId": 1161623,
+        "name": "Joeke Kloosterman",
+        "url": "https://cuescore.com/player/Joeke+Kloosterman/1161623",
+        "mvp": "42.9%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 0,
+            "framesWon": 13,
+            "framesLost": 18
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
+          },
+          "Straightpool": {
+            "matchesPlayed": 4,
+            "matchesWon": 2,
+            "pointsWon": 264,
+            "pointsLost": 233
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-10-17T11:06:42Z"
+          },
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-11-22T13:11:53Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-11-22T15:26:58Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-06T12:59:25Z"
+          },
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-12-06T15:04:33Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1161497,
+        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
+        "name": "Ronald Dekker",
+        "lastFive": []
+      },
+      {
+        "playerId": 1187397,
+        "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
+        "name": "Timothy Voortman",
+        "mvp": "0.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 0,
+            "framesWon": 4,
+            "framesLost": 14
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-09-27T11:48:55Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-10-17T11:06:38Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1161034,
+        "url": "https://cuescore.com/player/Jimmy+Lin/1161034",
+        "name": "Jimmy Lin",
+        "mvp": "66.7%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 35,
+            "framesLost": 23
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 2
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-10-17T12:13:06Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-11-22T13:12:29Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-22T15:26:15Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-12-06T12:59:23Z"
+          },
+          {
+            "result": "W",
+            "discipline": 10,
+            "date": "2026-12-06T15:07:43Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1187403,
+        "url": "https://cuescore.com/player/Bauke+de+With/1187403",
+        "name": "Bauke de With",
+        "mvp": "0.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 8
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-09-27T11:49:00Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-12-06T12:59:58Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1160287,
+        "url": "https://cuescore.com/player/Johan+Koops/1160287",
+        "name": "Johan Koops",
+        "mvp": "50.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 1
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 7,
+            "framesLost": 8
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-10-17T12:09:29Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-10-17T12:13:11Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1164150,
+        "url": "https://cuescore.com/player/Hindrik+de+Haan/1164150",
+        "name": "Hindrik de Haan",
+        "mvp": "0.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 9
+          },
+          "8-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 0,
+            "framesWon": 7,
+            "framesLost": 14
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-09-27T11:48:44Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-09-27T11:48:49Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-12-06T12:59:54Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1187507,
+        "url": "https://cuescore.com/player/Gregor+Badzwol/1187507",
+        "name": "Gregor Badzwol",
+        "mvp": "0.0%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "10-Ball": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 8
+          }
+        },
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-22T13:12:21Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-11-22T15:27:17Z"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "position": 8,
     "teamName": "Mannen van Noord",
     "teamId": 1172430,
     "played": 3,
@@ -2600,413 +3063,6 @@
             "result": "L",
             "discipline": 8,
             "date": "2026-12-06T17:27:56Z"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "position": 8,
-    "teamName": "N-Joyriders",
-    "teamId": 1172479,
-    "played": 3,
-    "wins": 1,
-    "losses": 2,
-    "ties": 0,
-    "points": 6,
-    "lastFive": [
-      {
-        "result": "L",
-        "opponent": "De Sjoel 99",
-        "teamScore": 0,
-        "opponentScore": 7,
-        "date": "2026-09-27T11:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Beetie Skwiez",
-        "teamScore": 4,
-        "opponentScore": 3,
-        "date": "2026-10-17T11:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Nog 1tje dan",
-        "teamScore": 1,
-        "opponentScore": 6,
-        "date": "2026-11-22T12:00:00Z"
-      }
-    ],
-    "games": [
-      {
-        "result": "L",
-        "opponent": "De Sjoel 99",
-        "teamScore": 0,
-        "opponentScore": 7,
-        "date": "2026-09-27T11:00:00Z"
-      },
-      {
-        "result": "W",
-        "opponent": "Beetie Skwiez",
-        "teamScore": 4,
-        "opponentScore": 3,
-        "date": "2026-10-17T11:00:00Z"
-      },
-      {
-        "result": "L",
-        "opponent": "Nog 1tje dan",
-        "teamScore": 1,
-        "opponentScore": 6,
-        "date": "2026-11-22T12:00:00Z"
-      }
-    ],
-    "members": [
-      {
-        "playerId": 1161623,
-        "name": "Joeke Kloosterman",
-        "url": "https://cuescore.com/player/Joeke+Kloosterman/1161623",
-        "mvp": "20.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "framesWon": 13,
-            "framesLost": 18
-          },
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": 3,
-            "matchesWon": 1,
-            "pointsWon": 189,
-            "pointsLost": 183
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-10-17T11:06:42Z"
-          },
-          {
-            "result": "L",
-            "discipline": 14,
-            "date": "2026-11-22T13:11:53Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-11-22T15:26:58Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-12-06T12:59:25Z"
-          },
-          {
-            "result": "W",
-            "discipline": 14,
-            "date": "2026-12-06T15:04:33Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1161497,
-        "url": "https://cuescore.com/player/Ronald+Dekker/1161497",
-        "name": "Ronald Dekker",
-        "lastFive": []
-      },
-      {
-        "playerId": 1187397,
-        "url": "https://cuescore.com/player/Timothy+Voortman/1187397",
-        "name": "Timothy Voortman",
-        "mvp": "0.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 14
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-09-27T11:48:55Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-17T11:06:38Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1161034,
-        "url": "https://cuescore.com/player/Jimmy+Lin/1161034",
-        "name": "Jimmy Lin",
-        "mvp": "75.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 14
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 5,
-            "framesLost": 7
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-10-17T12:13:06Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-11-22T13:12:29Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-22T15:26:15Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-12-06T12:59:23Z"
-          },
-          {
-            "result": "W",
-            "discipline": 10,
-            "date": "2026-12-06T15:07:43Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1187403,
-        "url": "https://cuescore.com/player/Bauke+de+With/1187403",
-        "name": "Bauke de With",
-        "mvp": "0.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 8
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-09-27T11:49:00Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-12-06T12:59:58Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1160287,
-        "url": "https://cuescore.com/player/Johan+Koops/1160287",
-        "name": "Johan Koops",
-        "mvp": "50.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 7,
-            "framesLost": 1
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 7,
-            "framesLost": 8
-          }
-        },
-        "lastFive": [
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-17T12:09:29Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-10-17T12:13:11Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1164150,
-        "url": "https://cuescore.com/player/Hindrik+de+Haan/1164150",
-        "name": "Hindrik de Haan",
-        "mvp": "0.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 5,
-            "framesLost": 9
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 7
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-09-27T11:48:44Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-09-27T11:48:49Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-12-06T12:59:54Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1187507,
-        "url": "https://cuescore.com/player/Gregor+Badzwol/1187507",
-        "name": "Gregor Badzwol",
-        "mvp": "0.0%",
-        "stats": {
-          "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "8-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 5,
-            "framesLost": 7
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 6,
-            "framesLost": 8
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-22T13:12:21Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-11-22T15:27:17Z"
           }
         ]
       }

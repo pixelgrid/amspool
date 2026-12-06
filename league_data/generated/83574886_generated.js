@@ -511,7 +511,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -520,10 +520,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -532,10 +532,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -578,10 +578,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -590,10 +590,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -639,13 +639,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -680,10 +680,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -958,7 +958,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -967,10 +967,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -990,13 +990,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -1054,13 +1054,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -1069,10 +1069,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -1118,7 +1118,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -1127,10 +1127,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -1139,10 +1139,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -1876,7 +1876,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -1885,10 +1885,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -1908,13 +1908,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -1972,13 +1972,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -1987,10 +1987,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -2036,7 +2036,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -2045,10 +2045,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -2057,10 +2057,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -2301,7 +2301,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -2310,10 +2310,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -2322,10 +2322,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -2368,10 +2368,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -2380,10 +2380,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -2429,13 +2429,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -2470,10 +2470,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4005,7 +4005,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -4014,10 +4014,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4026,10 +4026,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -4072,10 +4072,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4084,10 +4084,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -4133,13 +4133,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4174,10 +4174,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4410,7 +4410,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -4419,10 +4419,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4442,13 +4442,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4506,13 +4506,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4521,10 +4521,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -4570,7 +4570,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -4579,10 +4579,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -4591,10 +4591,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -4771,7 +4771,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -4780,10 +4780,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4803,13 +4803,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4867,13 +4867,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4882,10 +4882,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -4931,7 +4931,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -4940,10 +4940,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -4952,10 +4952,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -4997,7 +4997,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -5006,10 +5006,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -5018,10 +5018,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -5064,10 +5064,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -5076,10 +5076,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -5125,13 +5125,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -5166,10 +5166,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7253,7 +7253,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -7262,10 +7262,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7285,13 +7285,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -7349,13 +7349,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -7364,10 +7364,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -7413,7 +7413,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -7422,10 +7422,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -7434,10 +7434,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -7462,7 +7462,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -7471,10 +7471,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7483,10 +7483,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -7529,10 +7529,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -7541,10 +7541,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -7590,13 +7590,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -7631,10 +7631,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7850,7 +7850,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -7859,10 +7859,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7871,10 +7871,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -7917,10 +7917,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -7929,10 +7929,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -7978,13 +7978,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -8019,10 +8019,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -8228,7 +8228,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -8237,10 +8237,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -8260,13 +8260,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -8324,13 +8324,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -8339,10 +8339,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -8388,7 +8388,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -8397,10 +8397,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -8409,10 +8409,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -9981,7 +9981,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -9990,10 +9990,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -10013,13 +10013,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -10077,13 +10077,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -10092,10 +10092,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -10141,7 +10141,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -10150,10 +10150,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -10162,10 +10162,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -10401,7 +10401,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -10410,10 +10410,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -10422,10 +10422,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -10468,10 +10468,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -10480,10 +10480,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -10529,13 +10529,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -10570,10 +10570,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -11076,7 +11076,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -11085,10 +11085,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -11097,10 +11097,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -11143,10 +11143,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -11155,10 +11155,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -11204,13 +11204,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -11245,10 +11245,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -11513,7 +11513,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -11522,10 +11522,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -11545,13 +11545,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -11609,13 +11609,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -11624,10 +11624,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -11673,7 +11673,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -11682,10 +11682,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -11694,10 +11694,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -12834,7 +12834,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -12843,10 +12843,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -12866,13 +12866,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -12930,13 +12930,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -12945,10 +12945,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -12994,7 +12994,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -13003,10 +13003,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -13015,10 +13015,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -13264,7 +13264,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -13273,10 +13273,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -13285,10 +13285,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -13331,10 +13331,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -13343,10 +13343,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -13392,13 +13392,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -13433,10 +13433,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -14565,7 +14565,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -14574,10 +14574,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -14586,10 +14586,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -14632,10 +14632,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -14644,10 +14644,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -14693,13 +14693,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -14734,10 +14734,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15007,7 +15007,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -15016,10 +15016,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15039,13 +15039,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15103,13 +15103,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15118,10 +15118,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -15167,7 +15167,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -15176,10 +15176,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -15188,10 +15188,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -15390,7 +15390,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -15399,10 +15399,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15422,13 +15422,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15486,13 +15486,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15501,10 +15501,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -15550,7 +15550,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -15559,10 +15559,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -15571,10 +15571,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -15918,7 +15918,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -15927,10 +15927,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15939,10 +15939,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -15985,10 +15985,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15997,10 +15997,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -16046,13 +16046,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -16087,10 +16087,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18017,7 +18017,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -18026,10 +18026,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18038,10 +18038,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -18084,10 +18084,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18096,10 +18096,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -18145,13 +18145,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18186,10 +18186,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18243,7 +18243,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -18252,10 +18252,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18275,13 +18275,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18339,13 +18339,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18354,10 +18354,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -18403,7 +18403,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -18412,10 +18412,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -18424,10 +18424,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -18469,7 +18469,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -18478,10 +18478,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18490,10 +18490,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -18536,10 +18536,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18548,10 +18548,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -18597,13 +18597,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18638,10 +18638,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18852,7 +18852,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -18861,10 +18861,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18884,13 +18884,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18948,13 +18948,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18963,10 +18963,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -19012,7 +19012,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -19021,10 +19021,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -19033,10 +19033,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -20934,7 +20934,7 @@ export default [
         "playerId": 1160979,
         "name": "Mario Martokarijo",
         "url": "https://cuescore.com/player/Mario+Martokarijo/1160979",
-        "mvp": "50.0%",
+        "mvp": "66.7%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -20943,10 +20943,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 11,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -20966,13 +20966,13 @@ export default [
         "playerId": 1160980,
         "url": "https://cuescore.com/player/Geordie+Sahilatua/1160980",
         "name": "Geordie Sahilatua",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 3,
-            "framesWon": 27,
-            "framesLost": 21
+            "matchesPlayed": 4,
+            "matchesWon": 4,
+            "framesWon": 36,
+            "framesLost": 27
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -21030,13 +21030,13 @@ export default [
         "playerId": 1105500,
         "url": "https://cuescore.com/player/Patrick+Berkenpas/1105500",
         "name": "Patrick Berkenpas",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 6
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "framesWon": 18,
+            "framesLost": 11
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -21045,10 +21045,10 @@ export default [
             "framesLost": 1
           },
           "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 88,
+            "pointsLost": 100
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -21094,7 +21094,7 @@ export default [
         "playerId": 1161839,
         "url": "https://cuescore.com/player/OC+Chan/1161839",
         "name": "OC Chan",
-        "mvp": "66.7%",
+        "mvp": "80.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -21103,10 +21103,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 5
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -21115,10 +21115,10 @@ export default [
             "pointsLost": 100
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 11
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 14
           }
         }
       },
@@ -21295,7 +21295,7 @@ export default [
         "playerId": 1162005,
         "url": "https://cuescore.com/player/Hugo+Leung/1162005",
         "name": "Hugo Leung",
-        "mvp": "100.0%",
+        "mvp": "50.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -21304,10 +21304,10 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 14,
-            "framesLost": 5
+            "framesWon": 20,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -21316,10 +21316,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 3,
+            "framesLost": 8
           }
         }
       },
@@ -21362,10 +21362,10 @@ export default [
         "mvp": "50.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 14,
+            "framesLost": 12
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -21374,10 +21374,10 @@ export default [
             "framesLost": 3
           },
           "Straightpool": {
-            "matchesPlayed": 2,
-            "matchesWon": 0,
-            "pointsWon": 118,
-            "pointsLost": 200
+            "matchesPlayed": 3,
+            "matchesWon": 1,
+            "pointsWon": 218,
+            "pointsLost": 288
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -21423,13 +21423,13 @@ export default [
         "playerId": 1160131,
         "url": "https://cuescore.com/player/ACE+Cheung/1160131",
         "name": "ACE Cheung",
-        "mvp": "50.0%",
+        "mvp": "33.3%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 6,
+            "framesLost": 9
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -21464,10 +21464,10 @@ export default [
             "framesLost": 18
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 5,
+            "framesLost": 7
           },
           "Straightpool": {
             "matchesPlayed": null,
