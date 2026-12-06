@@ -24881,7 +24881,7 @@ export default [
     "playerB": "No Pro's",
     "playerAUrl": "https://cuescore.com/team/The+Pocketeers/46973665",
     "playerBUrl": "https://cuescore.com/team/No+Pro%27s/30756547",
-    "startTime": "2026-11-30T19:00:00Z",
+    "startTime": "2026-12-22T19:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
       "venueID": "1172427",
