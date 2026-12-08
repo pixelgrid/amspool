@@ -722,19 +722,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -757,16 +757,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -826,13 +826,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -854,7 +854,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -869,10 +869,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -932,7 +932,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -941,10 +941,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -958,13 +958,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -2045,7 +2045,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -2054,10 +2054,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -2071,13 +2071,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -2097,13 +2097,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -2123,7 +2123,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -2138,10 +2138,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -2149,7 +2149,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -2158,10 +2158,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -2194,12 +2194,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -2246,7 +2246,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -2261,10 +2261,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -2272,7 +2272,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -2281,10 +2281,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -2298,7 +2298,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -2307,10 +2307,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -2324,13 +2324,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -3474,7 +3474,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -3483,10 +3483,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -3500,13 +3500,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -3526,13 +3526,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -3552,7 +3552,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -3567,10 +3567,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -3578,7 +3578,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -3587,10 +3587,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -3606,12 +3606,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -3658,7 +3658,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -3673,10 +3673,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -3684,7 +3684,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -3693,10 +3693,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -3710,7 +3710,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -3719,10 +3719,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -3736,13 +3736,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -4561,7 +4561,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -4576,10 +4576,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -4639,7 +4639,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -4648,10 +4648,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -4665,13 +4665,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -5182,19 +5182,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -5217,16 +5217,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -5286,13 +5286,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -6064,19 +6064,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -6099,16 +6099,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -6168,13 +6168,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -6815,7 +6815,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -6830,10 +6830,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -6893,7 +6893,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -6902,10 +6902,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -6919,13 +6919,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -7432,12 +7432,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -7484,7 +7484,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -7499,10 +7499,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -7510,7 +7510,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -7519,10 +7519,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -7536,7 +7536,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -7545,10 +7545,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -7562,13 +7562,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -7928,7 +7928,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -7937,10 +7937,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -7954,13 +7954,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -7980,13 +7980,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -8006,7 +8006,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -8021,10 +8021,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -8032,7 +8032,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -8041,10 +8041,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -8769,7 +8769,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -8778,10 +8778,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -8795,13 +8795,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -8821,13 +8821,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -8847,7 +8847,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -8862,10 +8862,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -8873,7 +8873,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -8882,10 +8882,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -9577,12 +9577,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -9629,7 +9629,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -9644,10 +9644,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -9655,7 +9655,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -9664,10 +9664,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -9681,7 +9681,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -9690,10 +9690,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -9707,13 +9707,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -9752,7 +9752,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -9767,10 +9767,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -9830,7 +9830,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -9839,10 +9839,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -9856,13 +9856,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -11023,19 +11023,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -11058,16 +11058,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -11127,13 +11127,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -11250,19 +11250,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -11285,16 +11285,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -11354,13 +11354,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -12618,12 +12618,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -12670,7 +12670,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -12685,10 +12685,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -12696,7 +12696,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -12705,10 +12705,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -12722,7 +12722,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -12731,10 +12731,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -12748,13 +12748,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -12776,7 +12776,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -12791,10 +12791,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -12854,7 +12854,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -12863,10 +12863,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -12880,13 +12880,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -13811,7 +13811,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -13820,10 +13820,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -13837,13 +13837,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -13863,13 +13863,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -13889,7 +13889,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -13904,10 +13904,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -13915,7 +13915,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -13924,10 +13924,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -14170,7 +14170,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -14179,10 +14179,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -14196,13 +14196,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -14222,13 +14222,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -14248,7 +14248,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -14263,10 +14263,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -14274,7 +14274,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -14283,10 +14283,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -15021,7 +15021,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -15036,10 +15036,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -15099,7 +15099,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -15108,10 +15108,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -15125,13 +15125,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -15486,12 +15486,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -15538,7 +15538,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -15553,10 +15553,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -15564,7 +15564,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15573,10 +15573,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -15590,7 +15590,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -15599,10 +15599,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -15616,13 +15616,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -16389,19 +16389,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -16424,16 +16424,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -16493,13 +16493,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -17421,19 +17421,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -17456,16 +17456,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -17525,13 +17525,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -17960,12 +17960,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -18012,7 +18012,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -18027,10 +18027,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -18038,7 +18038,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18047,10 +18047,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -18064,7 +18064,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -18073,10 +18073,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -18090,13 +18090,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -18633,7 +18633,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -18648,10 +18648,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -18711,7 +18711,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -18720,10 +18720,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -18737,13 +18737,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -19198,7 +19198,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -19207,10 +19207,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -19224,13 +19224,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -19250,13 +19250,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -19276,7 +19276,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -19291,10 +19291,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -19302,7 +19302,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -19311,10 +19311,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -20141,7 +20141,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -20150,10 +20150,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -20167,13 +20167,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -20193,13 +20193,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -20219,7 +20219,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -20234,10 +20234,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -20245,7 +20245,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -20254,10 +20254,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -20290,7 +20290,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -20305,10 +20305,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -20368,7 +20368,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -20377,10 +20377,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -20394,13 +20394,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -21327,12 +21327,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -21379,7 +21379,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -21394,10 +21394,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -21405,7 +21405,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -21414,10 +21414,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -21431,7 +21431,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -21440,10 +21440,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -21457,13 +21457,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -21580,19 +21580,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -21615,16 +21615,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -21684,13 +21684,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -23146,12 +23146,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -23198,7 +23198,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -23213,10 +23213,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -23224,7 +23224,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -23233,10 +23233,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -23250,7 +23250,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -23259,10 +23259,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -23276,13 +23276,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -23382,19 +23382,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -23417,16 +23417,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -23486,13 +23486,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -24384,7 +24384,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -24393,10 +24393,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -24410,13 +24410,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -24436,13 +24436,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -24462,7 +24462,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -24477,10 +24477,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -24488,7 +24488,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -24497,10 +24497,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -24516,7 +24516,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -24531,10 +24531,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -24594,7 +24594,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -24603,10 +24603,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -24620,13 +24620,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -25528,7 +25528,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -25543,10 +25543,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -25606,7 +25606,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -25615,10 +25615,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -25632,13 +25632,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -26050,7 +26050,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -26059,10 +26059,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -26076,13 +26076,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -26102,13 +26102,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -26128,7 +26128,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -26143,10 +26143,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -26154,7 +26154,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -26163,10 +26163,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -26849,19 +26849,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -26884,16 +26884,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -26953,13 +26953,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -27340,12 +27340,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -27392,7 +27392,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -27407,10 +27407,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -27418,7 +27418,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -27427,10 +27427,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -27444,7 +27444,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -27453,10 +27453,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -27470,13 +27470,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -28337,12 +28337,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -28389,7 +28389,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -28404,10 +28404,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -28415,7 +28415,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -28424,10 +28424,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -28441,7 +28441,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -28450,10 +28450,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -28467,13 +28467,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -29239,19 +29239,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -29274,16 +29274,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -29343,13 +29343,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -29726,7 +29726,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -29735,10 +29735,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -29752,13 +29752,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -29778,13 +29778,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -29804,7 +29804,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -29819,10 +29819,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -29830,7 +29830,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -29839,10 +29839,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -30487,7 +30487,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -30502,10 +30502,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -30565,7 +30565,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -30574,10 +30574,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -30591,13 +30591,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -30898,7 +30898,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -30913,10 +30913,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -30976,7 +30976,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -30985,10 +30985,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -31002,13 +31002,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -31891,7 +31891,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -31900,10 +31900,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -31917,13 +31917,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -31943,13 +31943,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -31969,7 +31969,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -31984,10 +31984,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -31995,7 +31995,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -32004,10 +32004,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -32118,19 +32118,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -32153,16 +32153,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -32222,13 +32222,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -33301,12 +33301,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -33353,7 +33353,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -33368,10 +33368,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -33379,7 +33379,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -33388,10 +33388,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -33405,7 +33405,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -33414,10 +33414,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -33431,13 +33431,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -33476,12 +33476,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -33528,7 +33528,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -33543,10 +33543,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -33554,7 +33554,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -33563,10 +33563,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -33580,7 +33580,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -33589,10 +33589,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -33606,13 +33606,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -34912,7 +34912,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -34921,10 +34921,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -34938,13 +34938,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -34964,13 +34964,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -34990,7 +34990,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -35005,10 +35005,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -35016,7 +35016,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -35025,10 +35025,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -35122,19 +35122,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -35157,16 +35157,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -35226,13 +35226,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -35931,7 +35931,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -35946,10 +35946,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -36009,7 +36009,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -36018,10 +36018,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -36035,13 +36035,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -36708,7 +36708,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -36723,10 +36723,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -36786,7 +36786,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -36795,10 +36795,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -36812,13 +36812,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -37356,19 +37356,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -37391,16 +37391,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -37460,13 +37460,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -37904,7 +37904,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -37913,10 +37913,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -37930,13 +37930,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -37956,13 +37956,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -37982,7 +37982,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -37997,10 +37997,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -38008,7 +38008,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -38017,10 +38017,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -38745,12 +38745,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -38797,7 +38797,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -38812,10 +38812,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -38823,7 +38823,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -38832,10 +38832,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -38849,7 +38849,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -38858,10 +38858,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -38875,13 +38875,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -39543,12 +39543,12 @@ export default [
         "playerId": 50945791,
         "name": "Lewis Fontes",
         "url": "https://cuescore.com/player/Lewis+Fontes/50945791",
-        "mvp": "57.1%",
+        "mvp": "62.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 4,
-            "framesWon": 19,
+            "matchesPlayed": 8,
+            "matchesWon": 5,
+            "framesWon": 23,
             "framesLost": 21
           },
           "9-Ball": {
@@ -39595,7 +39595,7 @@ export default [
         "playerId": 37095604,
         "url": "https://cuescore.com/player/Milo+Alexander/37095604",
         "name": "Milo Alexander",
-        "mvp": "66.7%",
+        "mvp": "71.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -39610,10 +39610,10 @@ export default [
             "framesLost": 3
           },
           "10-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 19
           }
         }
       },
@@ -39621,7 +39621,7 @@ export default [
         "playerId": 79738039,
         "url": "https://cuescore.com/player/Iman+Ab/79738039",
         "name": "Iman Ab",
-        "mvp": "37.5%",
+        "mvp": "44.4%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -39630,10 +39630,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 24,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -39647,7 +39647,7 @@ export default [
         "playerId": 48179935,
         "url": "https://cuescore.com/player/Cuong+Tran/48179935",
         "name": "Cuong Tran",
-        "mvp": "71.4%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -39656,10 +39656,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 26,
-            "framesLost": 19
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 31,
+            "framesLost": 20
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -39673,13 +39673,13 @@ export default [
         "playerId": 46396654,
         "url": "https://cuescore.com/player/Younes+El/46396654",
         "name": "Younes El",
-        "mvp": "87.5%",
+        "mvp": "88.9%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 4,
-            "framesWon": 16,
-            "framesLost": 12
+            "matchesPlayed": 6,
+            "matchesWon": 5,
+            "framesWon": 20,
+            "framesLost": 13
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -40103,7 +40103,7 @@ export default [
         "playerId": 46399831,
         "name": "Gurps",
         "url": "https://cuescore.com/player/Gurps/46399831",
-        "mvp": "45.5%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -40112,10 +40112,10 @@ export default [
             "framesLost": 15
           },
           "9-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 19
+            "matchesPlayed": 6,
+            "matchesWon": 3,
+            "framesWon": 24,
+            "framesLost": 23
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -40129,13 +40129,13 @@ export default [
         "playerId": 75953749,
         "url": "https://cuescore.com/player/Ties+Stief/75953749",
         "name": "Ties Stief",
-        "mvp": "25.0%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 0,
-            "framesWon": 2,
-            "framesLost": 8
+            "framesWon": 3,
+            "framesLost": 12
           },
           "9-Ball": {
             "matchesPlayed": 6,
@@ -40155,13 +40155,13 @@ export default [
         "playerId": 15499606,
         "url": "https://cuescore.com/player/Toby+Griffioen/15499606",
         "name": "Toby Griffioen",
-        "mvp": "75.0%",
+        "mvp": "77.8%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 9,
+            "framesLost": 10
           },
           "9-Ball": {
             "matchesPlayed": 4,
@@ -40181,7 +40181,7 @@ export default [
         "playerId": 51496804,
         "url": "https://cuescore.com/player/Bjorn+Lucas/51496804",
         "name": "Bjorn Lucas",
-        "mvp": "70.0%",
+        "mvp": "72.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -40196,10 +40196,10 @@ export default [
             "framesLost": 0
           },
           "10-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
+            "matchesPlayed": 4,
+            "matchesWon": 3,
+            "framesWon": 17,
+            "framesLost": 10
           }
         }
       },
@@ -40207,7 +40207,7 @@ export default [
         "playerId": 52320367,
         "url": "https://cuescore.com/player/Jurij+Menih/52320367",
         "name": "Jurij Menih",
-        "mvp": "75.0%",
+        "mvp": "66.7%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 4,
@@ -40216,10 +40216,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 6
+            "framesWon": 13,
+            "framesLost": 11
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -41093,19 +41093,19 @@ export default [
         "playerId": 76149370,
         "url": "https://cuescore.com/player/Lucie+van+Dam/76149370",
         "name": "Lucie van Dam",
-        "mvp": "28.6%",
+        "mvp": "22.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 2,
-            "framesWon": 19,
-            "framesLost": 28
+            "framesWon": 20,
+            "framesLost": 33
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -41128,16 +41128,16 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
+            "framesWon": 2,
+            "framesLost": 10
           },
           "10-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 0,
-            "framesWon": 4,
-            "framesLost": 20
+            "framesWon": 5,
+            "framesLost": 25
           }
         }
       },
@@ -41197,13 +41197,13 @@ export default [
         "playerId": 8118206,
         "url": "https://cuescore.com/player/Bas+Clason/8118206",
         "name": "Bas Clason",
-        "mvp": "55.6%",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
+            "matchesPlayed": 7,
             "matchesWon": 3,
             "framesWon": 16,
-            "framesLost": 17
+            "framesLost": 21
           },
           "9-Ball": {
             "matchesPlayed": 2,
@@ -41242,7 +41242,7 @@ export default [
         "playerId": 1176705,
         "name": "Ali Isik",
         "url": "https://cuescore.com/player/Ali+Isik/1176705",
-        "mvp": "28.6%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 6,
@@ -41257,10 +41257,10 @@ export default [
             "framesLost": 5
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         }
       },
@@ -41320,7 +41320,7 @@ export default [
         "playerId": 37771660,
         "url": "https://cuescore.com/player/A.+%22Sakalam%22/37771660",
         "name": "A. \"Sakalam\"",
-        "mvp": "62.5%",
+        "mvp": "61.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -41329,10 +41329,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 18
+            "matchesPlayed": 8,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 7,
@@ -41346,13 +41346,13 @@ export default [
         "playerId": 1187483,
         "url": "https://cuescore.com/player/Hashmatullah+Nazir/1187483",
         "name": "Hashmatullah Nazir",
-        "mvp": "83.3%",
+        "mvp": "75.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 13,
-            "framesLost": 11
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 20,
+            "framesLost": 16
           },
           "9-Ball": {
             "matchesPlayed": 1,
