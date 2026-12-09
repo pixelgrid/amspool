@@ -408,7 +408,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -417,16 +417,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -541,13 +541,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -605,13 +605,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -626,10 +626,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -1879,13 +1879,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -1911,13 +1911,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -1926,10 +1926,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -1980,7 +1980,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -1989,10 +1989,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -2001,10 +2001,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -2910,13 +2910,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -2942,13 +2942,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -2957,10 +2957,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -3011,7 +3011,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -3020,10 +3020,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -3032,10 +3032,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -4668,7 +4668,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4677,16 +4677,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -4801,13 +4801,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4865,13 +4865,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4886,10 +4886,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -4916,7 +4916,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4925,16 +4925,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -5049,13 +5049,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -5113,13 +5113,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -5134,10 +5134,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -7212,13 +7212,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7244,13 +7244,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -7259,10 +7259,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -7313,7 +7313,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -7322,10 +7322,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -7334,10 +7334,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -7563,13 +7563,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7595,13 +7595,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -7610,10 +7610,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -7664,7 +7664,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -7673,10 +7673,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -7685,10 +7685,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -9306,7 +9306,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -9315,16 +9315,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -9439,13 +9439,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -9503,13 +9503,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -9524,10 +9524,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -10426,7 +10426,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -10435,16 +10435,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -10559,13 +10559,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -10623,13 +10623,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -10644,10 +10644,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -11877,13 +11877,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -11909,13 +11909,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -11924,10 +11924,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -11978,7 +11978,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -11987,10 +11987,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -11999,10 +11999,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -12906,13 +12906,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -12938,13 +12938,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -12953,10 +12953,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -13007,7 +13007,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -13016,10 +13016,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -13028,10 +13028,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -13878,7 +13878,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -13887,16 +13887,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -14011,13 +14011,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -14075,13 +14075,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -14096,10 +14096,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -15700,7 +15700,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15709,16 +15709,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -15833,13 +15833,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15897,13 +15897,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15918,10 +15918,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -16363,13 +16363,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -16395,13 +16395,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -16410,10 +16410,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -16464,7 +16464,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -16473,10 +16473,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -16485,10 +16485,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -17997,7 +17997,7 @@ export default [
     "playerB": "Mooie Ballen",
     "playerAUrl": "https://cuescore.com/team/Restless/1176532",
     "playerBUrl": "https://cuescore.com/team/Mooie+Ballen/1176520",
-    "startTime": "2026-11-26T19:00:00Z",
+    "startTime": "2026-12-17T19:00:00Z",
     "venueData": {
       "venueName": "Mokum Pool & Darts",
       "venueID": "60451687",
@@ -18185,13 +18185,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18217,13 +18217,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -18232,10 +18232,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -18286,7 +18286,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -18295,10 +18295,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -18307,10 +18307,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -18337,7 +18337,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18346,16 +18346,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -18470,13 +18470,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18534,13 +18534,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18555,10 +18555,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -20839,13 +20839,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -20871,13 +20871,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -20886,10 +20886,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -20940,7 +20940,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -20949,10 +20949,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -20961,10 +20961,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -20974,7 +20974,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -20983,16 +20983,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -21107,13 +21107,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -21171,13 +21171,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -21192,10 +21192,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -22850,7 +22850,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -22859,16 +22859,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -22983,13 +22983,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -23047,13 +23047,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -23068,10 +23068,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -23587,13 +23587,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -23619,13 +23619,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -23634,10 +23634,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -23688,7 +23688,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -23697,10 +23697,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -23709,10 +23709,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -25320,13 +25320,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -25352,13 +25352,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -25367,10 +25367,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -25421,7 +25421,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -25430,10 +25430,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -25442,10 +25442,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -26317,7 +26317,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -26326,16 +26326,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -26450,13 +26450,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -26514,13 +26514,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -26535,10 +26535,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -27530,7 +27530,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -27539,16 +27539,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -27663,13 +27663,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -27727,13 +27727,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -27748,10 +27748,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -28640,13 +28640,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -28672,13 +28672,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -28687,10 +28687,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -28741,7 +28741,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -28750,10 +28750,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -28762,10 +28762,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -30032,13 +30032,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -30064,13 +30064,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -30079,10 +30079,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -30133,7 +30133,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -30142,10 +30142,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -30154,10 +30154,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -31424,7 +31424,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -31433,16 +31433,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -31557,13 +31557,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -31621,13 +31621,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -31642,10 +31642,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -32043,7 +32043,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -32052,16 +32052,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -32176,13 +32176,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -32240,13 +32240,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -32261,10 +32261,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -33914,13 +33914,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -33946,13 +33946,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -33961,10 +33961,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -34015,7 +34015,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -34024,10 +34024,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -34036,10 +34036,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -34292,13 +34292,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -34324,13 +34324,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -34339,10 +34339,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -34393,7 +34393,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -34402,10 +34402,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -34414,10 +34414,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -36492,7 +36492,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -36501,16 +36501,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -36625,13 +36625,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -36689,13 +36689,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -36710,10 +36710,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -37214,7 +37214,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -37223,16 +37223,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -37347,13 +37347,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -37411,13 +37411,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -37432,10 +37432,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -39036,13 +39036,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -39068,13 +39068,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -39083,10 +39083,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -39137,7 +39137,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -39146,10 +39146,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -39158,10 +39158,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -39635,13 +39635,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -39667,13 +39667,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -39682,10 +39682,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -39736,7 +39736,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -39745,10 +39745,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -39757,10 +39757,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -40973,7 +40973,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -40982,16 +40982,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -41106,13 +41106,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -41170,13 +41170,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -41191,10 +41191,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -42434,7 +42434,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -42443,16 +42443,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -42567,13 +42567,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -42631,13 +42631,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -42652,10 +42652,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -43485,13 +43485,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -43517,13 +43517,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -43532,10 +43532,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -43586,7 +43586,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -43595,10 +43595,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -43607,10 +43607,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -44941,13 +44941,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -44973,13 +44973,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -44988,10 +44988,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -45042,7 +45042,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -45051,10 +45051,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -45063,10 +45063,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -45491,7 +45491,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -45500,16 +45500,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -45624,13 +45624,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -45688,13 +45688,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -45709,10 +45709,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -47767,7 +47767,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -47776,16 +47776,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -47900,13 +47900,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -47964,13 +47964,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -47985,10 +47985,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -47998,13 +47998,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -48030,13 +48030,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -48045,10 +48045,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -48099,7 +48099,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -48108,10 +48108,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -48120,10 +48120,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -50009,7 +50009,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -50018,16 +50018,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -50142,13 +50142,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -50206,13 +50206,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -50227,10 +50227,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }
@@ -50257,13 +50257,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -50289,13 +50289,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -50304,10 +50304,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -50358,7 +50358,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -50367,10 +50367,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -50379,10 +50379,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -52388,13 +52388,13 @@ export default [
         "playerId": 1162241,
         "name": "Michiel Hiep",
         "url": "https://cuescore.com/player/Michiel+Hiep/1162241",
-        "mvp": "66.7%",
+        "mvp": "69.2%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 5,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 18
+            "matchesPlayed": 6,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 20
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -52420,13 +52420,13 @@ export default [
         "playerId": 1162528,
         "url": "https://cuescore.com/player/Dylan+van+Keulen/1162528",
         "name": "Dylan van Keulen",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 4,
-            "framesWon": 27,
-            "framesLost": 15
+            "matchesPlayed": 7,
+            "matchesWon": 5,
+            "framesWon": 32,
+            "framesLost": 17
           },
           "Straightpool": {
             "matchesPlayed": 1,
@@ -52435,10 +52435,10 @@ export default [
             "pointsLost": 49
           },
           "9-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 6,
+            "framesLost": 4
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -52489,7 +52489,7 @@ export default [
         "playerId": 1162911,
         "url": "https://cuescore.com/player/Casper+Verstegen/1162911",
         "name": "Casper Verstegen",
-        "mvp": "81.8%",
+        "mvp": "76.9%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 3,
@@ -52498,10 +52498,10 @@ export default [
             "framesLost": 11
           },
           "Straightpool": {
-            "matchesPlayed": 6,
-            "matchesWon": 5,
-            "pointsWon": 337,
-            "pointsLost": 191
+            "matchesPlayed": 7,
+            "matchesWon": 6,
+            "pointsWon": 397,
+            "pointsLost": 248
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -52510,10 +52510,10 @@ export default [
             "framesLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 2
+            "framesWon": 13,
+            "framesLost": 7
           }
         }
       }
@@ -53046,7 +53046,7 @@ export default [
         "playerId": 1162689,
         "name": "Govert de With",
         "url": "https://cuescore.com/player/Govert+de+With/1162689",
-        "mvp": "25.0%",
+        "mvp": "20.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -53055,16 +53055,16 @@ export default [
             "framesLost": 5
           },
           "Straightpool": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 1,
-            "pointsWon": 130,
-            "pointsLost": 214
+            "pointsWon": 187,
+            "pointsLost": 274
           },
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
-            "framesWon": 0,
-            "framesLost": 6
+            "framesWon": 4,
+            "framesLost": 12
           },
           "10-Ball": {
             "matchesPlayed": 2,
@@ -53179,13 +53179,13 @@ export default [
         "playerId": 1162851,
         "url": "https://cuescore.com/player/Yan+Chan/1162851",
         "name": "Yan Chan",
-        "mvp": "11.1%",
+        "mvp": "10.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 1,
-            "framesWon": 13,
-            "framesLost": 32
+            "framesWon": 15,
+            "framesLost": 37
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -53243,13 +53243,13 @@ export default [
         "playerId": 1162482,
         "url": "https://cuescore.com/player/Sander+Vriens/1162482",
         "name": "Sander Vriens",
-        "mvp": "44.4%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 10
+            "framesWon": 11,
+            "framesLost": 15
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -53264,10 +53264,10 @@ export default [
             "framesLost": 16
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 6,
-            "framesLost": 6
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 11,
+            "framesLost": 9
           }
         }
       }

@@ -22693,7 +22693,7 @@ export default [
     "playerB": "Nice Rack",
     "playerAUrl": "https://cuescore.com/team/Natural+Spawn+Killers/6229472",
     "playerBUrl": "https://cuescore.com/team/Nice+Rack/1176648",
-    "startTime": "2026-12-14T19:00:00Z",
+    "startTime": "2026-12-08T19:00:00Z",
     "venueData": {
       "venueName": "Poollokaal De Gracht",
       "venueID": "1168481",
