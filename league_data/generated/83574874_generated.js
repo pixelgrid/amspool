@@ -2331,38 +2331,6 @@ export default [
             "pointsLost": null
           }
         }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
       }
     ]
   },
@@ -2534,38 +2502,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -3573,38 +3509,6 @@ export default [
             "pointsLost": null
           }
         }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
       }
     ],
     "teamB": [
@@ -4120,38 +4024,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -5881,38 +5753,6 @@ export default [
             "pointsLost": null
           }
         }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
       }
     ],
     "teamB": [
@@ -6558,38 +6398,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -8415,38 +8223,6 @@ export default [
             "pointsLost": null
           }
         }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
       }
     ]
   },
@@ -9404,38 +9180,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -10919,38 +10663,6 @@ export default [
             "pointsLost": null
           }
         }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
       }
     ],
     "teamB": [
@@ -11913,38 +11625,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15390,38 +15070,6 @@ export default [
             "pointsLost": null
           }
         }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
       }
     ]
   },
@@ -16072,38 +15720,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -16882,38 +16498,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18758,38 +18342,6 @@ export default [
             "matchesWon": 1,
             "framesWon": 9,
             "framesLost": 12
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          }
-        }
-      },
-      {
-        "playerId": 13331119,
-        "url": "https://cuescore.com/player/Sky+van+den+Berg/13331119",
-        "name": "Sky van den Berg",
-        "mvp": "100.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 13
-          },
-          "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
           },
           "Straightpool": {
             "matchesPlayed": null,
