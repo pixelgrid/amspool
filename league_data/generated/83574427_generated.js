@@ -2790,8 +2790,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -3323,8 +3323,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -8690,8 +8690,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -9822,8 +9822,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -14379,8 +14379,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -16385,8 +16385,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -20031,8 +20031,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -22889,8 +22889,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -25688,8 +25688,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -29398,8 +29398,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -31394,8 +31394,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -35902,8 +35902,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -37019,8 +37019,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -42239,8 +42239,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -42676,8 +42676,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -48495,8 +48495,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -49239,8 +49239,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -54184,8 +54184,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -55738,8 +55738,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -59809,8 +59809,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -62274,8 +62274,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -65493,8 +65493,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -68805,8 +68805,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -71172,8 +71172,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -75287,8 +75287,8 @@ export default [
     "teamA": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {
@@ -76856,8 +76856,8 @@ export default [
     "teamB": [
       {
         "playerId": 1116789,
-        "name": "Wouter Moes",
-        "url": "https://cuescore.com/player/Wouter+Moes/1116789",
+        "name": "Lefty Moes",
+        "url": "https://cuescore.com/player/Lefty+Moes/1116789",
         "mvp": "100.0%",
         "stats": {
           "8-Ball": {

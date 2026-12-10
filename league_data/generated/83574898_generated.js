@@ -1258,8 +1258,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -3075,8 +3075,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -4542,8 +4542,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -7162,8 +7162,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -8001,8 +8001,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -11175,8 +11175,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -11391,8 +11391,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -14744,8 +14744,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -15672,8 +15672,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -18301,8 +18301,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -19656,8 +19656,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -21558,8 +21558,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -23844,8 +23844,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -24943,8 +24943,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -27857,8 +27857,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -28402,8 +28402,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -31723,8 +31723,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
@@ -32322,8 +32322,8 @@ export default [
       },
       {
         "playerId": 1247702,
-        "url": "https://cuescore.com/player/Rick+T/1247702",
-        "name": "Rick T",
+        "url": "https://cuescore.com/player/Rick+Telehala/1247702",
+        "name": "Rick Telehala",
         "mvp": "0.0%",
         "stats": {
           "9-Ball": {
