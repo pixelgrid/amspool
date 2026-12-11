@@ -4232,7 +4232,7 @@ export default [
     "playerB": "Hustlin PCD",
     "playerAUrl": "https://cuescore.com/team/Focus+Billiards+1/62655247",
     "playerBUrl": "https://cuescore.com/team/Hustlin+PCD/6221102",
-    "startTime": "2026-10-25T12:00:00Z",
+    "startTime": "2027-02-27T12:00:00Z",
     "venueData": {
       "venueName": "Focus Billiards",
       "venueID": "62655235",
