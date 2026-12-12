@@ -23827,7 +23827,7 @@ export default [
     "playerB": "Rising Legends",
     "playerAUrl": "https://cuescore.com/team/Mokum%27s+Running+English/61336255",
     "playerBUrl": "https://cuescore.com/team/Rising+Legends/84677638",
-    "startTime": "2026-12-10T19:00:00Z",
+    "startTime": "2027-01-28T19:00:00Z",
     "venueData": {
       "venueName": "Mokum Pool & Darts",
       "venueID": "60451687",

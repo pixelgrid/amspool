@@ -15048,7 +15048,7 @@ export default [
     "playerB": "Mokum Mayhem",
     "playerAUrl": "https://cuescore.com/team/Mokumse+Maaiers/1176531",
     "playerBUrl": "https://cuescore.com/team/Mokum+Mayhem/2852247",
-    "startTime": "2026-11-16T19:00:00Z",
+    "startTime": "2027-01-12T19:00:00Z",
     "venueData": {
       "venueName": "Mokum Pool & Darts",
       "venueID": "60451687",
