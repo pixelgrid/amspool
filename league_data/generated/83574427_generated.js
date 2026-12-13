@@ -2512,6 +2512,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -2724,8 +2729,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -3693,6 +3698,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -3888,8 +3898,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -8413,8 +8423,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -9043,6 +9053,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -9510,6 +9525,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -10387,8 +10407,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -14038,8 +14058,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -14941,6 +14961,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -16011,6 +16036,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -16923,8 +16953,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -19722,8 +19752,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -20566,6 +20596,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -22547,6 +22582,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -23454,8 +23494,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -25401,8 +25441,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -26250,6 +26290,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -29078,6 +29123,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -29936,8 +29986,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -31085,8 +31135,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -31929,6 +31979,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -35560,6 +35615,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -36499,8 +36559,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -36678,8 +36738,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -37613,6 +37673,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -41897,6 +41962,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -42593,8 +42663,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -43305,8 +43375,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -43464,6 +43534,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -48218,8 +48293,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -48394,6 +48469,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -48863,6 +48943,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -49804,8 +49889,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -53907,8 +53992,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -54748,6 +54833,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -55426,6 +55516,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -56367,8 +56462,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -59559,8 +59654,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -60435,6 +60530,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -61991,6 +62091,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -62871,8 +62976,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -65216,8 +65321,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -66087,6 +66192,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -68495,6 +68605,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -69380,8 +69495,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -70922,8 +71037,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -71744,6 +71859,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
@@ -75004,6 +75124,11 @@ export default [
         }
       },
       {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
+      },
+      {
         "playerId": 62664601,
         "url": "https://cuescore.com/player/Finn+van+den+berg/62664601",
         "name": "Finn van den berg",
@@ -75884,8 +76009,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -76547,8 +76672,8 @@ export default [
       },
       {
         "playerId": 1163937,
-        "url": "https://cuescore.com/player/Joachim+Sullivan/1163937",
-        "name": "Joachim Sullivan",
+        "url": "https://cuescore.com/player/Joa+Rackless/1163937",
+        "name": "Joa Rackless",
         "mvp": "55.6%",
         "stats": {
           "8-Ball": {
@@ -77450,6 +77575,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 1159534,
+        "url": "https://cuescore.com/player/Peter+de+Vries/1159534",
+        "name": "Peter de Vries"
       },
       {
         "playerId": 62664601,
