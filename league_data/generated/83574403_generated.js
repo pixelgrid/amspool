@@ -495,7 +495,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -504,10 +504,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -521,7 +521,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -530,10 +530,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -547,12 +547,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -562,10 +562,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -599,13 +599,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -2352,13 +2352,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -2378,7 +2378,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -2387,10 +2387,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -2430,7 +2430,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -2445,10 +2445,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -2456,7 +2456,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -2465,10 +2465,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -2485,10 +2485,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -3167,13 +3167,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -3193,7 +3193,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -3202,10 +3202,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -3245,7 +3245,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -3260,10 +3260,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -3271,7 +3271,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -3280,10 +3280,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -3300,10 +3300,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -4972,7 +4972,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4981,10 +4981,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -4998,7 +4998,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -5007,10 +5007,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -5024,12 +5024,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -5039,10 +5039,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -5076,13 +5076,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -6508,7 +6508,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -6517,10 +6517,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -6534,7 +6534,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -6543,10 +6543,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -6560,12 +6560,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -6575,10 +6575,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -6612,13 +6612,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -8209,13 +8209,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -8235,7 +8235,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -8244,10 +8244,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -8287,7 +8287,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -8302,10 +8302,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -8313,7 +8313,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -8322,10 +8322,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -8342,10 +8342,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -8594,13 +8594,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -8620,7 +8620,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -8629,10 +8629,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -8672,7 +8672,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -8687,10 +8687,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -8698,7 +8698,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -8707,10 +8707,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -8727,10 +8727,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -10163,7 +10163,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -10172,10 +10172,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -10189,7 +10189,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -10198,10 +10198,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -10215,12 +10215,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -10230,10 +10230,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -10267,13 +10267,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -12469,7 +12469,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -12478,10 +12478,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -12495,7 +12495,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -12504,10 +12504,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -12521,12 +12521,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -12536,10 +12536,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -12573,13 +12573,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -13653,13 +13653,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -13679,7 +13679,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -13688,10 +13688,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -13731,7 +13731,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -13746,10 +13746,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -13757,7 +13757,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -13766,10 +13766,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -13786,10 +13786,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -14508,13 +14508,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -14534,7 +14534,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -14543,10 +14543,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -14586,7 +14586,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -14601,10 +14601,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -14612,7 +14612,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -14621,10 +14621,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -14641,10 +14641,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -15354,7 +15354,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -15363,10 +15363,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -15380,7 +15380,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -15389,10 +15389,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -15406,12 +15406,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -15421,10 +15421,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -15458,13 +15458,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -18352,7 +18352,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18361,10 +18361,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -18378,7 +18378,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -18387,10 +18387,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -18404,12 +18404,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -18419,10 +18419,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -18456,13 +18456,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -18834,13 +18834,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -18860,7 +18860,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -18869,10 +18869,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -18912,7 +18912,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -18927,10 +18927,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -18938,7 +18938,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18947,10 +18947,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -18967,10 +18967,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -20474,13 +20474,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -20500,7 +20500,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -20509,10 +20509,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -20552,7 +20552,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -20567,10 +20567,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -20578,7 +20578,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -20587,10 +20587,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -20607,10 +20607,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -20649,7 +20649,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -20658,10 +20658,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -20675,7 +20675,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -20684,10 +20684,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -20701,12 +20701,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -20716,10 +20716,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -20753,13 +20753,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -24077,13 +24077,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -24103,7 +24103,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -24112,10 +24112,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -24155,7 +24155,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -24170,10 +24170,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -24181,7 +24181,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -24190,10 +24190,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -24210,10 +24210,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -24235,7 +24235,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -24244,10 +24244,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -24261,7 +24261,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -24270,10 +24270,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -24287,12 +24287,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -24302,10 +24302,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -24339,13 +24339,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -25918,7 +25918,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -25927,10 +25927,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -25944,7 +25944,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -25953,10 +25953,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -25970,12 +25970,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -25985,10 +25985,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -26022,13 +26022,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -26284,13 +26284,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -26310,7 +26310,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -26319,10 +26319,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -26362,7 +26362,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -26377,10 +26377,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -26388,7 +26388,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -26397,10 +26397,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -26417,10 +26417,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -29388,13 +29388,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -29414,7 +29414,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -29423,10 +29423,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -29466,7 +29466,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -29481,10 +29481,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -29492,7 +29492,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -29501,10 +29501,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -29521,10 +29521,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -30149,7 +30149,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -30158,10 +30158,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -30175,7 +30175,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -30184,10 +30184,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -30201,12 +30201,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -30216,10 +30216,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -30253,13 +30253,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -31099,7 +31099,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -31108,10 +31108,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -31125,7 +31125,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -31134,10 +31134,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -31151,12 +31151,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -31166,10 +31166,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -31203,13 +31203,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -32250,13 +32250,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -32276,7 +32276,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -32285,10 +32285,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -32328,7 +32328,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -32343,10 +32343,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -32354,7 +32354,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -32363,10 +32363,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -32383,10 +32383,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -34527,13 +34527,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -34553,7 +34553,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -34562,10 +34562,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -34605,7 +34605,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -34620,10 +34620,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -34631,7 +34631,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -34640,10 +34640,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -34660,10 +34660,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -36115,7 +36115,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -36124,10 +36124,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -36141,7 +36141,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -36150,10 +36150,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -36167,12 +36167,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -36182,10 +36182,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -36219,13 +36219,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -36474,7 +36474,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -36483,10 +36483,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -36500,7 +36500,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -36509,10 +36509,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -36526,12 +36526,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -36541,10 +36541,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -36578,13 +36578,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
@@ -38211,13 +38211,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -38237,7 +38237,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -38246,10 +38246,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -38289,7 +38289,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -38304,10 +38304,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -38315,7 +38315,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -38324,10 +38324,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -38344,10 +38344,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -39718,13 +39718,13 @@ export default [
         "playerId": 1163611,
         "name": "Marieke de Boer",
         "url": "https://cuescore.com/player/Marieke+de+Boer/1163611",
-        "mvp": "37.5%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 7,
+            "matchesPlayed": 8,
             "matchesWon": 3,
-            "framesWon": 21,
-            "framesLost": 20
+            "framesWon": 23,
+            "framesLost": 24
           },
           "9-Ball": {
             "matchesPlayed": 1,
@@ -39744,7 +39744,7 @@ export default [
         "playerId": 34202416,
         "url": "https://cuescore.com/player/Hasjiem+WH/34202416",
         "name": "Hasjiem WH",
-        "mvp": "16.7%",
+        "mvp": "14.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 2,
@@ -39753,10 +39753,10 @@ export default [
             "framesLost": 8
           },
           "9-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": 4,
             "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 13
+            "framesWon": 13,
+            "framesLost": 18
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -39796,7 +39796,7 @@ export default [
         "playerId": 8034949,
         "url": "https://cuescore.com/player/Michel+van+der+Bilt/8034949",
         "name": "Michel van der Bilt",
-        "mvp": "40.0%",
+        "mvp": "33.3%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -39811,10 +39811,10 @@ export default [
             "framesLost": 12
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 5,
-            "framesLost": 8
+            "framesWon": 6,
+            "framesLost": 13
           }
         }
       },
@@ -39822,7 +39822,7 @@ export default [
         "playerId": 7788998,
         "url": "https://cuescore.com/player/Elmar+Lochtenberg/7788998",
         "name": "Elmar Lochtenberg",
-        "mvp": "66.7%",
+        "mvp": "57.1%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -39831,10 +39831,10 @@ export default [
             "framesLost": 3
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 5,
             "matchesWon": 3,
-            "framesWon": 18,
-            "framesLost": 14
+            "framesWon": 21,
+            "framesLost": 19
           },
           "10-Ball": {
             "matchesPlayed": 1,
@@ -39851,10 +39851,10 @@ export default [
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 0,
             "framesWon": 2,
-            "framesLost": 4
+            "framesLost": 8
           },
           "9-Ball": {
             "matchesPlayed": 3,
@@ -41606,7 +41606,7 @@ export default [
         "playerId": 47226928,
         "name": "Ali Ghoreifi",
         "url": "https://cuescore.com/player/Ali+Ghoreifi/47226928",
-        "mvp": "40.0%",
+        "mvp": "45.5%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": 1,
@@ -41615,10 +41615,10 @@ export default [
             "framesLost": 4
           },
           "9-Ball": {
-            "matchesPlayed": 6,
-            "matchesWon": 3,
-            "framesWon": 22,
-            "framesLost": 23
+            "matchesPlayed": 7,
+            "matchesWon": 4,
+            "framesWon": 27,
+            "framesLost": 26
           },
           "10-Ball": {
             "matchesPlayed": 3,
@@ -41632,7 +41632,7 @@ export default [
         "playerId": 88620592,
         "url": "https://cuescore.com/player/Kevin+Neeft/88620592",
         "name": "Kevin Neeft",
-        "mvp": "14.3%",
+        "mvp": "25.0%",
         "stats": {
           "8-Ball": {
             "matchesPlayed": null,
@@ -41641,10 +41641,10 @@ export default [
             "framesLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 7,
-            "matchesWon": 1,
-            "framesWon": 16,
-            "framesLost": 33
+            "matchesPlayed": 8,
+            "matchesWon": 2,
+            "framesWon": 21,
+            "framesLost": 36
           },
           "10-Ball": {
             "matchesPlayed": null,
@@ -41658,12 +41658,12 @@ export default [
         "playerId": 1163692,
         "url": "https://cuescore.com/player/Dani%C3%ABl+Bruens/1163692",
         "name": "Daniël Bruens",
-        "mvp": "92.3%",
+        "mvp": "93.3%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 10,
-            "matchesWon": 9,
-            "framesWon": 38,
+            "matchesPlayed": 11,
+            "matchesWon": 10,
+            "framesWon": 42,
             "framesLost": 16
           },
           "9-Ball": {
@@ -41673,10 +41673,10 @@ export default [
             "framesLost": 4
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 10,
-            "framesLost": 7
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 15,
+            "framesLost": 8
           }
         }
       },
@@ -41710,13 +41710,13 @@ export default [
         "playerId": 47238124,
         "url": "https://cuescore.com/player/matt+jones/47238124",
         "name": "matt jones",
-        "mvp": "75.0%",
+        "mvp": "80.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 3,
-            "framesWon": 15,
-            "framesLost": 7
+            "matchesPlayed": 5,
+            "matchesWon": 4,
+            "framesWon": 19,
+            "framesLost": 9
           },
           "9-Ball": {
             "matchesPlayed": null,
