@@ -69,14 +69,14 @@
     "playerId": "21260116",
     "name": "Danny Bast",
     "url": "https://cuescore.com/player/Danny+Bast/21260116",
-    "mvp": "92.9%",
-    "participationRate": 80,
+    "mvp": "93.3%",
+    "participationRate": 81.8,
     "stats": {
       "8-Ball": {
-        "matchesPlayed": 11,
-        "matchesWon": 10,
-        "framesWon": 52,
-        "framesLost": 18
+        "matchesPlayed": 12,
+        "matchesWon": 11,
+        "framesWon": 57,
+        "framesLost": 20
       },
       "Straightpool": {
         "matchesPlayed": 3,
@@ -135,8 +135,8 @@
     "playerId": "1159837",
     "name": "Ahmet Bozkurt",
     "url": "https://cuescore.com/player/Ahmet+Bozkurt/1159837",
-    "mvp": "83.3%",
-    "participationRate": 70,
+    "mvp": "85.7%",
+    "participationRate": 72.7,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 4,
@@ -145,16 +145,16 @@
         "framesLost": 9
       },
       "Straightpool": {
-        "matchesPlayed": 4,
-        "matchesWon": 3,
-        "pointsWon": 196,
-        "pointsLost": 102
+        "matchesPlayed": 5,
+        "matchesWon": 4,
+        "pointsWon": 246,
+        "pointsLost": 131
       },
       "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 6,
-        "framesLost": 2
+        "matchesPlayed": 2,
+        "matchesWon": 2,
+        "framesWon": 12,
+        "framesLost": 5
       },
       "10-Ball": {
         "matchesPlayed": 3,
@@ -367,7 +367,7 @@
     "name": "Stefan Lam",
     "url": "https://cuescore.com/player/Stefan+Lam/14139304",
     "mvp": "71.4%",
-    "participationRate": 70,
+    "participationRate": 63.6,
     "stats": {
       "8-Ball": {
         "matchesPlayed": null,
@@ -565,7 +565,7 @@
     "name": "Renato Torres",
     "url": "https://cuescore.com/player/Renato+Torres/40296037",
     "mvp": "60.0%",
-    "participationRate": 70,
+    "participationRate": 63.6,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 2,
@@ -590,39 +590,6 @@
         "matchesWon": 1,
         "framesWon": 13,
         "framesLost": 11
-      }
-    }
-  },
-  {
-    "playerId": "69311032",
-    "name": "Melih Ay",
-    "url": "https://cuescore.com/player/Melih+Ay/69311032",
-    "mvp": "57.1%",
-    "participationRate": 100,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 7,
-        "matchesWon": 4,
-        "framesWon": 26,
-        "framesLost": 27
-      },
-      "Straightpool": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "pointsWon": null,
-        "pointsLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": 5,
-        "matchesWon": 3,
-        "framesWon": 28,
-        "framesLost": 21
-      },
-      "10-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 9
       }
     }
   },
@@ -788,6 +755,39 @@
         "matchesWon": 0,
         "framesWon": 6,
         "framesLost": 10
+      }
+    }
+  },
+  {
+    "playerId": "69311032",
+    "name": "Melih Ay",
+    "url": "https://cuescore.com/player/Melih+Ay/69311032",
+    "mvp": "50.0%",
+    "participationRate": 100,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 8,
+        "matchesWon": 4,
+        "framesWon": 28,
+        "framesLost": 32
+      },
+      "Straightpool": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "pointsWon": null,
+        "pointsLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": 6,
+        "matchesWon": 3,
+        "framesWon": 31,
+        "framesLost": 27
+      },
+      "10-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 9
       }
     }
   },
@@ -990,39 +990,6 @@
     }
   },
   {
-    "playerId": "34200361",
-    "name": "Tofail Wagid Hosain",
-    "url": "https://cuescore.com/player/Tofail+Wagid+Hosain/34200361",
-    "mvp": "44.4%",
-    "participationRate": 77.8,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 4,
-        "framesLost": 5
-      },
-      "Straightpool": {
-        "matchesPlayed": 5,
-        "matchesWon": 2,
-        "pointsWon": 180,
-        "pointsLost": 243
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 2,
-        "framesLost": 6
-      },
-      "10-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 2,
-        "framesWon": 10,
-        "framesLost": 2
-      }
-    }
-  },
-  {
     "playerId": "1162815",
     "name": "Sander Marnette",
     "url": "https://cuescore.com/player/Sander+Marnette/1162815",
@@ -1122,6 +1089,39 @@
     }
   },
   {
+    "playerId": "34200361",
+    "name": "Tofail Wagid Hosain",
+    "url": "https://cuescore.com/player/Tofail+Wagid+Hosain/34200361",
+    "mvp": "40.0%",
+    "participationRate": 80,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 4,
+        "framesLost": 5
+      },
+      "Straightpool": {
+        "matchesPlayed": 5,
+        "matchesWon": 2,
+        "pointsWon": 180,
+        "pointsLost": 243
+      },
+      "9-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 2,
+        "framesLost": 6
+      },
+      "10-Ball": {
+        "matchesPlayed": 3,
+        "matchesWon": 2,
+        "framesWon": 10,
+        "framesLost": 7
+      }
+    }
+  },
+  {
     "playerId": "18389575",
     "name": "Anton Bardakhan",
     "url": "https://cuescore.com/player/Anton+Bardakhan/18389575",
@@ -1165,7 +1165,7 @@
         "matchesPlayed": 8,
         "matchesWon": 3,
         "framesWon": 29,
-        "framesLost": 32
+        "framesLost": 33
       },
       "Straightpool": {
         "matchesPlayed": null,
@@ -1217,6 +1217,39 @@
         "matchesWon": 1,
         "framesWon": 8,
         "framesLost": 14
+      }
+    }
+  },
+  {
+    "playerId": "4798486",
+    "name": "Rein Scheidegger",
+    "url": "https://cuescore.com/player/Rein+Scheidegger/4798486",
+    "mvp": "36.4%",
+    "participationRate": 90,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 9,
+        "matchesWon": 4,
+        "framesWon": 28,
+        "framesLost": 39
+      },
+      "Straightpool": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "pointsWon": 61,
+        "pointsLost": 101
+      },
+      "9-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
       }
     }
   },
@@ -1452,39 +1485,6 @@
     }
   },
   {
-    "playerId": "4798486",
-    "name": "Rein Scheidegger",
-    "url": "https://cuescore.com/player/Rein+Scheidegger/4798486",
-    "mvp": "27.3%",
-    "participationRate": 90,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 9,
-        "matchesWon": 3,
-        "framesWon": 27,
-        "framesLost": 39
-      },
-      "Straightpool": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "pointsWon": 61,
-        "pointsLost": 101
-      },
-      "9-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      }
-    }
-  },
-  {
     "playerId": "32966269",
     "name": "Andy Fung",
     "url": "https://cuescore.com/player/Andy+Fung/32966269",
@@ -1514,39 +1514,6 @@
         "matchesWon": null,
         "framesWon": null,
         "framesLost": null
-      }
-    }
-  },
-  {
-    "playerId": "24669859",
-    "name": "Mohammed Tawfeeq",
-    "url": "https://cuescore.com/player/Mohammed+Tawfeeq/24669859",
-    "mvp": "25.0%",
-    "participationRate": 88.9,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 2,
-        "framesLost": 10
-      },
-      "Straightpool": {
-        "matchesPlayed": 3,
-        "matchesWon": 2,
-        "pointsWon": 122,
-        "pointsLost": 120
-      },
-      "9-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 0,
-        "framesWon": 7,
-        "framesLost": 12
-      },
-      "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 0,
-        "framesWon": 1,
-        "framesLost": 5
       }
     }
   },
@@ -1683,6 +1650,39 @@
     }
   },
   {
+    "playerId": "24669859",
+    "name": "Mohammed Tawfeeq",
+    "url": "https://cuescore.com/player/Mohammed+Tawfeeq/24669859",
+    "mvp": "22.2%",
+    "participationRate": 90,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "framesWon": 2,
+        "framesLost": 10
+      },
+      "Straightpool": {
+        "matchesPlayed": 4,
+        "matchesWon": 2,
+        "pointsWon": 151,
+        "pointsLost": 170
+      },
+      "9-Ball": {
+        "matchesPlayed": 2,
+        "matchesWon": 0,
+        "framesWon": 7,
+        "framesLost": 12
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 0,
+        "framesWon": 1,
+        "framesLost": 5
+      }
+    }
+  },
+  {
     "playerId": "16265656",
     "name": "Carlo Jonk",
     "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
@@ -1782,11 +1782,44 @@
     }
   },
   {
+    "playerId": "15891171",
+    "name": "Blake Burnard",
+    "url": "https://cuescore.com/player/Blake+Burnard/15891171",
+    "mvp": "100.0%",
+    "participationRate": 27.3,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 3,
+        "matchesWon": 3,
+        "framesWon": 15,
+        "framesLost": 2
+      },
+      "Straightpool": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "pointsWon": 51,
+        "pointsLost": 49
+      },
+      "9-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 0
+      }
+    }
+  },
+  {
     "playerId": "1159634",
     "name": "Ed Geels",
     "url": "https://cuescore.com/player/Ed+Geels/1159634",
     "mvp": "100.0%",
-    "participationRate": 20,
+    "participationRate": 18.2,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 1,
@@ -1811,39 +1844,6 @@
         "matchesWon": 1,
         "framesWon": 5,
         "framesLost": 2
-      }
-    }
-  },
-  {
-    "playerId": "15891171",
-    "name": "Blake Burnard",
-    "url": "https://cuescore.com/player/Blake+Burnard/15891171",
-    "mvp": "100.0%",
-    "participationRate": 20,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 2,
-        "matchesWon": 2,
-        "framesWon": 10,
-        "framesLost": 1
-      },
-      "Straightpool": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "pointsWon": 51,
-        "pointsLost": 49
-      },
-      "9-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "10-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
       }
     }
   },
@@ -1947,39 +1947,6 @@
     }
   },
   {
-    "playerId": "1164437",
-    "name": "Irfan Keyum",
-    "url": "https://cuescore.com/player/Irfan+Keyum/1164437",
-    "mvp": "100.0%",
-    "participationRate": 11.1,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "Straightpool": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "pointsWon": null,
-        "pointsLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 6,
-        "framesLost": 4
-      },
-      "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 3
-      }
-    }
-  },
-  {
     "playerId": "37793647",
     "name": "Nezar M",
     "url": "https://cuescore.com/player/Nezar+M/37793647",
@@ -2003,6 +1970,39 @@
         "matchesWon": null,
         "framesWon": null,
         "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 3
+      }
+    }
+  },
+  {
+    "playerId": "1164437",
+    "name": "Irfan Keyum",
+    "url": "https://cuescore.com/player/Irfan+Keyum/1164437",
+    "mvp": "100.0%",
+    "participationRate": 10,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "Straightpool": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "pointsWon": null,
+        "pointsLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 6,
+        "framesLost": 4
       },
       "10-Ball": {
         "matchesPlayed": 1,
@@ -2244,39 +2244,6 @@
     }
   },
   {
-    "playerId": "1656647",
-    "name": "Alexander Alekberov",
-    "url": "https://cuescore.com/player/Alexander+Alekberov/1656647",
-    "mvp": "50.0%",
-    "participationRate": 44.4,
-    "stats": {
-      "8-Ball": {
-        "matchesPlayed": 3,
-        "matchesWon": 1,
-        "framesWon": 12,
-        "framesLost": 10
-      },
-      "Straightpool": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "pointsWon": null,
-        "pointsLost": null
-      },
-      "9-Ball": {
-        "matchesPlayed": null,
-        "matchesWon": null,
-        "framesWon": null,
-        "framesLost": null
-      },
-      "10-Ball": {
-        "matchesPlayed": 1,
-        "matchesWon": 1,
-        "framesWon": 5,
-        "framesLost": 3
-      }
-    }
-  },
-  {
     "playerId": "17915515",
     "name": "Meghant Rai",
     "url": "https://cuescore.com/player/Meghant+Rai/17915515",
@@ -2380,7 +2347,7 @@
     "name": "Ronal Arabo",
     "url": "https://cuescore.com/player/Ronal+Arabo/37114903",
     "mvp": "50.0%",
-    "participationRate": 22.2,
+    "participationRate": 20,
     "stats": {
       "8-Ball": {
         "matchesPlayed": null,
@@ -2574,6 +2541,39 @@
     }
   },
   {
+    "playerId": "1656647",
+    "name": "Alexander Alekberov",
+    "url": "https://cuescore.com/player/Alexander+Alekberov/1656647",
+    "mvp": "40.0%",
+    "participationRate": 50,
+    "stats": {
+      "8-Ball": {
+        "matchesPlayed": 4,
+        "matchesWon": 1,
+        "framesWon": 13,
+        "framesLost": 15
+      },
+      "Straightpool": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "pointsWon": null,
+        "pointsLost": null
+      },
+      "9-Ball": {
+        "matchesPlayed": null,
+        "matchesWon": null,
+        "framesWon": null,
+        "framesLost": null
+      },
+      "10-Ball": {
+        "matchesPlayed": 1,
+        "matchesWon": 1,
+        "framesWon": 5,
+        "framesLost": 3
+      }
+    }
+  },
+  {
     "playerId": "51224212",
     "name": "Doruk Gunes",
     "url": "https://cuescore.com/player/Doruk+Gunes/51224212",
@@ -2743,7 +2743,7 @@
     "name": "Roderick Cicilia",
     "url": "https://cuescore.com/player/Roderick+Cicilia/41867425",
     "mvp": "16.7%",
-    "participationRate": 55.6,
+    "participationRate": 50,
     "stats": {
       "8-Ball": {
         "matchesPlayed": 5,

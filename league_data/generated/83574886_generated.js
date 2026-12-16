@@ -5386,7 +5386,7 @@ export default [
     "playerB": "Mokumse Straatratten",
     "playerAUrl": "https://cuescore.com/team/The+Wizards+Crypto.com/1172404",
     "playerBUrl": "https://cuescore.com/team/Mokumse+Straatratten/62184268",
-    "startTime": "2026-11-22T12:00:00Z",
+    "startTime": "2027-02-21T12:00:00Z",
     "venueData": {
       "venueName": "The Wizards",
       "venueID": "1168741",
