@@ -33818,7 +33818,7 @@ export default [
     "playerB": "Breaking Badly",
     "playerAUrl": "https://cuescore.com/team/Team+Volendam/3596529",
     "playerBUrl": "https://cuescore.com/team/Breaking+Badly/62160400",
-    "startTime": "2027-01-04T19:00:00Z",
+    "startTime": "2027-01-18T19:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
       "venueID": "1172427",
