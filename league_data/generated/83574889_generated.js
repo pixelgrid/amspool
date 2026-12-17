@@ -4303,7 +4303,7 @@ export default [
     "playerB": "Mannen van Noord",
     "playerAUrl": "https://cuescore.com/team/N-Joyriders/1172479",
     "playerBUrl": "https://cuescore.com/team/Mannen+van+Noord/1172430",
-    "startTime": "2026-10-25T12:00:00Z",
+    "startTime": "2027-01-17T12:00:00Z",
     "venueData": {
       "venueName": "N-Joy Drachten",
       "venueID": "1184224",
