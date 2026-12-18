@@ -697,15 +697,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "De bende van Noord",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/De+bende+van+Noord/6556590",
     "startTime": "2026-09-27T11:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -3109,9 +3109,9 @@ export default [
   },
   {
     "playerA": "Sharp Shooters",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Sharp+Shooters/9202001",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2026-10-04T11:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
@@ -4082,15 +4082,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "Mokum Oost",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Mokum+Oost/84039106",
     "startTime": "2026-10-18T11:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -7196,9 +7196,9 @@ export default [
   },
   {
     "playerA": "Fast and Faster",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Fast+and+Faster/30160531",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2026-11-08T12:00:00Z",
     "venueData": {
       "venueName": "Westend Snooker",
@@ -7472,15 +7472,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "Spin Doctors",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Spin+Doctors/1172481",
     "startTime": "2026-11-22T12:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -10862,15 +10862,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "Maan & de sterren",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Maan+%2526+de+sterren/83759572",
     "startTime": "2026-12-20T12:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -11624,9 +11624,9 @@ export default [
   },
   {
     "playerA": "The Magicians",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/The+Magicians/9155022",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2027-01-03T12:00:00Z",
     "venueData": {
       "venueName": "The Wizards",
@@ -14252,15 +14252,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "Brokum",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Brokum/86164435",
     "startTime": "2027-01-24T12:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -15706,9 +15706,9 @@ export default [
   },
   {
     "playerA": "Padoc 🥇",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Padoc+%F0%9F%A5%87/2890074",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2027-02-07T12:00:00Z",
     "venueData": {
       "venueName": "Padoc",
@@ -17510,9 +17510,9 @@ export default [
   },
   {
     "playerA": "De bende van Noord",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/De+bende+van+Noord/6556590",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2027-02-14T12:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
@@ -19920,15 +19920,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "Sharp Shooters",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Sharp+Shooters/9202001",
     "startTime": "2027-02-21T12:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -20895,9 +20895,9 @@ export default [
   },
   {
     "playerA": "Mokum Oost",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Mokum+Oost/84039106",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2027-03-07T11:30:00Z",
     "venueData": {
       "venueName": "Mokum Pool & Darts",
@@ -24007,15 +24007,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "Fast and Faster",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Fast+and+Faster/30160531",
     "startTime": "2027-03-21T12:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -24285,9 +24285,9 @@ export default [
   },
   {
     "playerA": "Spin Doctors",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Spin+Doctors/1172481",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2027-04-04T10:00:00Z",
     "venueData": {
       "venueName": "Plan B",
@@ -27675,9 +27675,9 @@ export default [
   },
   {
     "playerA": "Maan & de sterren",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Maan+%2526+de+sterren/83759572",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2027-04-18T11:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
@@ -28435,15 +28435,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "The Magicians",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/The+Magicians/9155022",
     "startTime": "2027-05-23T11:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
@@ -31065,9 +31065,9 @@ export default [
   },
   {
     "playerA": "Brokum",
-    "playerB": "Boven 't IJ",
+    "playerB": "Team Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Brokum/86164435",
-    "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerBUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "startTime": "2027-05-23T11:00:00Z",
     "venueData": {
       "venueName": "Mokum Pool & Darts",
@@ -32517,15 +32517,15 @@ export default [
     ]
   },
   {
-    "playerA": "Boven 't IJ",
+    "playerA": "Team Boven 't IJ",
     "playerB": "Padoc 🥇",
-    "playerAUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
+    "playerAUrl": "https://cuescore.com/team/Team+Boven+%27t+IJ/83804128",
     "playerBUrl": "https://cuescore.com/team/Padoc+%F0%9F%A5%87/2890074",
     "startTime": "2027-06-13T11:00:00Z",
     "venueData": {
       "venueName": "Poolcentrum Boven 't IJ",
-      "venueID": "1172427",
-      "venueUrl": "//cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
+      "venueID": 1172427,
+      "venueUrl": "https://cuescore.com/venue/Poolcentrum+Boven+%27t+IJ/1172427"
     },
     "tournamentUrl": "https://cuescore.com/tournament/Pool+Derde+Divisie+Noord-West+2026%252F2027/83574898",
     "tournamentName": "Pool Derde Divisie Noord-West 2026/2027",
