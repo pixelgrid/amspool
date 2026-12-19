@@ -201,11 +201,6 @@
         "lastFive": [
           {
             "result": "W",
-            "discipline": 14,
-            "date": "2026-10-25T13:22:36Z"
-          },
-          {
-            "result": "W",
             "discipline": 8,
             "date": "2026-11-07T13:16:12Z"
           },
@@ -223,6 +218,11 @@
             "result": "W",
             "discipline": 8,
             "date": "2026-12-06T14:14:36Z"
+          },
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-12-19T12:14:09Z"
           }
         ]
       },
@@ -283,6 +283,11 @@
             "result": "W",
             "discipline": 14,
             "date": "2026-11-07T15:12:00Z"
+          },
+          {
+            "result": "W",
+            "discipline": 14,
+            "date": "2026-12-19T12:14:09Z"
           }
         ]
       },
@@ -387,6 +392,11 @@
             "result": "W",
             "discipline": 9,
             "date": "2026-10-25T13:12:12Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-12-19T12:14:08Z"
           }
         ]
       }
@@ -1897,7 +1907,13 @@
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
         "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
-        "lastFive": []
+        "lastFive": [
+          {
+            "result": "L",
+            "discipline": 14,
+            "date": "2026-12-19T12:14:09Z"
+          }
+        ]
       },
       {
         "playerId": 1162005,
@@ -1950,6 +1966,11 @@
             "result": "L",
             "discipline": 10,
             "date": "2026-12-06T15:18:51Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-12-19T12:14:09Z"
           }
         ]
       },
@@ -2226,11 +2247,6 @@
         },
         "lastFive": [
           {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-09-27T11:04:55Z"
-          },
-          {
             "result": "W",
             "discipline": 10,
             "date": "2026-09-27T13:22:06Z"
@@ -2249,6 +2265,11 @@
             "result": "W",
             "discipline": 8,
             "date": "2026-11-22T13:37:59Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-12-19T12:14:08Z"
           }
         ]
       }
