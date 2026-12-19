@@ -505,13 +505,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -520,10 +515,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -575,13 +602,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -703,13 +730,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -724,10 +751,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -821,16 +848,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -855,7 +882,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -870,16 +897,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -924,19 +951,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -2295,13 +2322,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -2310,10 +2332,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -2365,13 +2419,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -2493,13 +2547,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -2514,10 +2568,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -2594,16 +2648,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -2628,7 +2682,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -2643,16 +2697,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -2697,19 +2751,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -3512,16 +3566,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -3546,7 +3600,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -3561,16 +3615,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -3615,19 +3669,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -3999,13 +4053,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -4014,10 +4063,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -4069,13 +4150,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -4197,13 +4278,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -4218,10 +4299,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -4991,13 +5072,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -5006,10 +5082,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -5061,13 +5169,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -5189,13 +5297,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -5210,10 +5318,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -6014,16 +6122,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -6048,7 +6156,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -6063,16 +6171,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -6117,19 +6225,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -6235,16 +6343,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -6269,7 +6377,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -6284,16 +6392,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -6338,19 +6446,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7456,13 +7564,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -7471,10 +7574,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7526,13 +7661,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -7654,13 +7789,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -7675,10 +7810,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -7844,13 +7979,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -7859,10 +7989,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -7914,13 +8076,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -8042,13 +8204,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -8063,10 +8225,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -8889,16 +9051,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -8923,7 +9085,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -8938,16 +9100,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -8992,19 +9154,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -9827,16 +9989,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -9861,7 +10023,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -9876,16 +10038,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -9930,19 +10092,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -10395,13 +10557,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -10410,10 +10567,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -10465,13 +10654,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -10593,13 +10782,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -10614,10 +10803,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -11070,13 +11259,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -11085,10 +11269,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -11140,13 +11356,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -11268,13 +11484,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -11289,10 +11505,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -11784,16 +12000,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -11818,7 +12034,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -11833,16 +12049,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -11887,19 +12103,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -13122,16 +13338,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -13156,7 +13372,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -13171,16 +13387,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -13225,19 +13441,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -13258,13 +13474,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -13273,10 +13484,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -13328,13 +13571,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -13456,13 +13699,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -13477,10 +13720,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -14406,16 +14649,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -14440,7 +14683,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -14455,16 +14698,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -14509,19 +14752,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -14559,13 +14802,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -14574,10 +14812,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -14629,13 +14899,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -14757,13 +15027,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -14778,10 +15048,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -15912,13 +16182,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -15927,10 +16192,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -15982,13 +16279,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -16110,13 +16407,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -16131,10 +16428,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -16579,16 +16876,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -16613,7 +16910,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -16628,16 +16925,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -16682,19 +16979,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -17134,16 +17431,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -17168,7 +17465,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -17183,16 +17480,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -17237,19 +17534,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18011,13 +18308,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -18026,10 +18318,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18081,13 +18405,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18209,13 +18533,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -18230,10 +18554,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -18463,13 +18787,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -18478,10 +18797,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -18533,13 +18884,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -18661,13 +19012,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -18682,10 +19033,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
@@ -19847,16 +20198,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -19881,7 +20232,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -19896,16 +20247,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -19950,19 +20301,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -20424,16 +20775,16 @@ export default [
         "mvp": "100.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 2,
-            "framesWon": 18,
-            "framesLost": 9
+            "matchesPlayed": 3,
+            "matchesWon": 3,
+            "framesWon": 27,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": 4,
-            "matchesWon": 4,
-            "framesWon": 28,
-            "framesLost": 9
+            "matchesPlayed": 5,
+            "matchesWon": 5,
+            "framesWon": 35,
+            "framesLost": 12
           },
           "Straightpool": {
             "matchesPlayed": 2,
@@ -20458,7 +20809,7 @@ export default [
         "playerId": 1161675,
         "url": "https://cuescore.com/player/Aziz+Moussati/1161675",
         "name": "Aziz Moussati",
-        "mvp": "75.0%",
+        "mvp": "83.3%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": 1,
@@ -20473,16 +20824,16 @@ export default [
             "framesLost": null
           },
           "Straightpool": {
-            "matchesPlayed": 1,
-            "matchesWon": 1,
-            "pointsWon": 101,
-            "pointsLost": 78
+            "matchesPlayed": 2,
+            "matchesWon": 2,
+            "pointsWon": 201,
+            "pointsLost": 117
           },
           "10-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 12,
-            "framesLost": 13
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 20,
+            "framesLost": 18
           }
         }
       },
@@ -20527,19 +20878,19 @@ export default [
         "playerId": 7447551,
         "url": "https://cuescore.com/player/Marcel+Nottebaum/7447551",
         "name": "Marcel Nottebaum",
-        "mvp": "100.0%",
+        "mvp": "75.0%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 9,
-            "framesLost": 3
+            "framesWon": 13,
+            "framesLost": 12
           },
           "8-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 1,
+            "framesWon": 7,
+            "framesLost": 4
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -21289,13 +21640,8 @@ export default [
       {
         "playerId": 1126363,
         "name": "Patrick Lie Kiauw",
-        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363"
-      },
-      {
-        "playerId": 1162005,
-        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
-        "name": "Hugo Leung",
-        "mvp": "50.0%",
+        "url": "https://cuescore.com/player/Patrick+Lie+Kiauw/1126363",
+        "mvp": "0.0%",
         "stats": {
           "9-Ball": {
             "matchesPlayed": null,
@@ -21304,10 +21650,42 @@ export default [
             "framesLost": null
           },
           "8-Ball": {
-            "matchesPlayed": 3,
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "Straightpool": {
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "pointsWon": 39,
+            "pointsLost": 100
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        }
+      },
+      {
+        "playerId": 1162005,
+        "url": "https://cuescore.com/player/Hugo+Leung/1162005",
+        "name": "Hugo Leung",
+        "mvp": "33.3%",
+        "stats": {
+          "9-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          },
+          "8-Ball": {
+            "matchesPlayed": 5,
             "matchesWon": 2,
-            "framesWon": 20,
-            "framesLost": 12
+            "framesWon": 27,
+            "framesLost": 26
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -21359,13 +21737,13 @@ export default [
         "playerId": 1539480,
         "url": "https://cuescore.com/player/Hassan+Osman/1539480",
         "name": "Hassan Osman",
-        "mvp": "50.0%",
+        "mvp": "42.9%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 12
+            "framesWon": 17,
+            "framesLost": 21
           },
           "8-Ball": {
             "matchesPlayed": 1,
@@ -21487,13 +21865,13 @@ export default [
         "playerId": 1090809,
         "url": "https://cuescore.com/player/Hoa+Nguyen/1090809",
         "name": "Hoa Nguyen",
-        "mvp": "60.0%",
+        "mvp": "57.1%",
         "stats": {
           "9-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 3,
-            "framesLost": 9
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 12,
+            "framesLost": 13
           },
           "8-Ball": {
             "matchesPlayed": 2,
@@ -21508,10 +21886,10 @@ export default [
             "pointsLost": null
           },
           "10-Ball": {
-            "matchesPlayed": 2,
+            "matchesPlayed": 3,
             "matchesWon": 2,
-            "framesWon": 16,
-            "framesLost": 10
+            "framesWon": 21,
+            "framesLost": 18
           }
         }
       }
