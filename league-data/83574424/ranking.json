@@ -1975,16 +1975,16 @@
     ],
     "members": [
       {
-        "playerId": 1161643,
-        "name": "Youssef ZKak",
-        "url": "https://cuescore.com/player/Youssef+ZKak/1161643",
-        "mvp": "33.3%",
+        "playerId": 1160401,
+        "name": "Roberto Vasselli",
+        "url": "https://cuescore.com/player/Roberto+Vasselli/1160401",
+        "mvp": "50.0%",
         "stats": {
           "8-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 8,
-            "framesLost": 8
+            "matchesPlayed": 3,
+            "matchesWon": 2,
+            "framesWon": 12,
+            "framesLost": 9
           },
           "Straightpool": {
             "matchesPlayed": null,
@@ -1993,43 +1993,43 @@
             "pointsLost": null
           },
           "9-Ball": {
-            "matchesPlayed": 4,
+            "matchesPlayed": 2,
             "matchesWon": 1,
-            "framesWon": 14,
-            "framesLost": 21
+            "framesWon": 10,
+            "framesLost": 11
           },
           "10-Ball": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "framesWon": null,
-            "framesLost": null
+            "matchesPlayed": 1,
+            "matchesWon": 0,
+            "framesWon": 1,
+            "framesLost": 5
           }
         },
         "lastFive": [
           {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-09-29T19:48:47Z"
+          },
+          {
             "result": "W",
             "discipline": 8,
-            "date": "2026-09-29T19:32:51Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-10-28T19:34:27Z"
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": ""
-          },
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-12-01T22:00:47Z"
+            "date": "2026-10-08T18:02:01Z"
           },
           {
             "result": "W",
             "discipline": 9,
-            "date": "2026-12-08T22:23:32Z"
+            "date": "2026-10-08T18:02:28Z"
+          },
+          {
+            "result": "L",
+            "discipline": 10,
+            "date": "2026-10-28T20:54:22Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-11-11T17:26:32Z"
           }
         ]
       },
@@ -2089,6 +2089,65 @@
             "result": "W",
             "discipline": 8,
             "date": "2026-12-01T20:16:08Z"
+          }
+        ]
+      },
+      {
+        "playerId": 1161643,
+        "url": "https://cuescore.com/player/Youssef+ZKak/1161643",
+        "name": "Youssef ZKak",
+        "mvp": "33.3%",
+        "stats": {
+          "8-Ball": {
+            "matchesPlayed": 2,
+            "matchesWon": 1,
+            "framesWon": 8,
+            "framesLost": 8
+          },
+          "Straightpool": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "pointsWon": null,
+            "pointsLost": null
+          },
+          "9-Ball": {
+            "matchesPlayed": 4,
+            "matchesWon": 1,
+            "framesWon": 14,
+            "framesLost": 21
+          },
+          "10-Ball": {
+            "matchesPlayed": null,
+            "matchesWon": null,
+            "framesWon": null,
+            "framesLost": null
+          }
+        },
+        "lastFive": [
+          {
+            "result": "W",
+            "discipline": 8,
+            "date": "2026-09-29T19:32:51Z"
+          },
+          {
+            "result": "L",
+            "discipline": 8,
+            "date": "2026-10-28T19:34:27Z"
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": ""
+          },
+          {
+            "result": "L",
+            "discipline": 9,
+            "date": "2026-12-01T22:00:47Z"
+          },
+          {
+            "result": "W",
+            "discipline": 9,
+            "date": "2026-12-08T22:23:32Z"
           }
         ]
       },
@@ -2266,65 +2325,6 @@
             "result": "W",
             "discipline": 8,
             "date": "2026-12-08T22:23:26Z"
-          }
-        ]
-      },
-      {
-        "playerId": 1160401,
-        "url": "https://cuescore.com/player/Roberto+Vasselli/1160401",
-        "name": "Roberto Vasselli",
-        "mvp": "50.0%",
-        "stats": {
-          "8-Ball": {
-            "matchesPlayed": 3,
-            "matchesWon": 2,
-            "framesWon": 12,
-            "framesLost": 9
-          },
-          "Straightpool": {
-            "matchesPlayed": null,
-            "matchesWon": null,
-            "pointsWon": null,
-            "pointsLost": null
-          },
-          "9-Ball": {
-            "matchesPlayed": 2,
-            "matchesWon": 1,
-            "framesWon": 10,
-            "framesLost": 11
-          },
-          "10-Ball": {
-            "matchesPlayed": 1,
-            "matchesWon": 0,
-            "framesWon": 1,
-            "framesLost": 5
-          }
-        },
-        "lastFive": [
-          {
-            "result": "L",
-            "discipline": 9,
-            "date": "2026-09-29T19:48:47Z"
-          },
-          {
-            "result": "W",
-            "discipline": 8,
-            "date": "2026-10-08T18:02:01Z"
-          },
-          {
-            "result": "W",
-            "discipline": 9,
-            "date": "2026-10-08T18:02:28Z"
-          },
-          {
-            "result": "L",
-            "discipline": 10,
-            "date": "2026-10-28T20:54:22Z"
-          },
-          {
-            "result": "L",
-            "discipline": 8,
-            "date": "2026-11-11T17:26:32Z"
           }
         ]
       }
