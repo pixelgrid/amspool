@@ -2000,8 +2000,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -4848,8 +4848,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -7733,8 +7733,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -11492,8 +11492,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -13525,8 +13525,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -18131,8 +18131,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -19285,8 +19285,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -24775,8 +24775,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -25018,8 +25018,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -30751,8 +30751,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -31883,8 +31883,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -36516,8 +36516,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -38554,8 +38554,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -42507,8 +42507,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -44967,8 +44967,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -48304,8 +48304,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -51638,8 +51638,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -54064,8 +54064,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -58250,8 +58250,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -59829,8 +59829,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -64894,8 +64894,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -65589,8 +65589,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -71290,8 +71290,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -72034,8 +72034,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -77087,8 +77087,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
@@ -78673,8 +78673,8 @@ export default [
       },
       {
         "playerId": 1702384,
-        "url": "https://cuescore.com/player/T+P/1702384",
-        "name": "T P",
+        "url": "https://cuescore.com/player/Tolga+P/1702384",
+        "name": "Tolga P",
         "mvp": "38.5%",
         "stats": {
           "8-Ball": {
