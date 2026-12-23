@@ -217,6 +217,149 @@ h1 {
   transform: rotate(45deg);
 }
 
+.next-games-notice {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  margin: 18px 10px;
+  padding: 18px 22px;
+  border: 1px solid #dbe3dc;
+  border-radius: 14px;
+  background: #f8fbf9;
+  color: #17221b;
+  text-align: left;
+  box-shadow: 0 8px 24px rgb(23 34 27 / 8%);
+}
+.next-games-notice.next-games-christmas {
+  border-color: #d8e7dc;
+  background: linear-gradient(135deg, #f7fbf8 0%, #edf5f0 100%);
+}
+.next-games-notice.next-games-easter {
+  border-color: #ecdfe8;
+  background: linear-gradient(135deg, #fffafd 0%, #f7edf3 100%);
+}
+.next-games-notice.next-games-summer {
+  border-color: #f1ddb0;
+  background: linear-gradient(135deg, #fffdf6 0%, #fff5d6 100%);
+}
+.next-games-artwork {
+  width: 180px;
+  max-height: 120px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: rgb(255 255 255 / 72%);
+}
+.next-games-artwork svg {
+  display: block;
+  width: 100%;
+  height: 120px;
+}
+.next-games-copy {
+  min-width: 0;
+}
+.next-games-eyebrow {
+  margin: 0 0 4px;
+  color: #16803c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.next-games-copy h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  line-height: 1.25;
+}
+.next-games-copy p:not(.next-games-eyebrow) {
+  margin: 0;
+  color: #526159;
+  font-size: 14px;
+}
+.next-games-question {
+  grid-column: 1 / -1;
+  margin: 4px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgb(82 97 89 / 16%);
+  color: #526159;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.summer-leagues {
+  margin: 18px 10px 32px;
+  text-align: left;
+}
+.summer-leagues > h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #17221b;
+}
+.summer-league-list {
+  display: grid;
+  gap: 8px;
+}
+.summer-league-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 58px;
+  padding: 10px 12px;
+  border: 1px solid #dbe3dc;
+  border-radius: 10px;
+  background: #fff;
+}
+.summer-league-row h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #17221b;
+}
+.summer-league-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.summer-league-actions button {
+  min-width: 64px;
+  border: 1px solid #16803c;
+  border-radius: 7px;
+  padding: 7px 10px;
+  background: #fff;
+  color: #16803c;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.summer-league-actions button:hover {
+  background: #16803c;
+  color: #fff;
+}
+
+@media (max-width: 560px) {
+  .next-games-notice {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 12px 10px;
+    padding: 14px;
+  }
+  .next-games-artwork {
+    width: 150px;
+    margin: 0 auto;
+  }
+  .next-games-copy {
+    text-align: center;
+  }
+  .summer-league-row {
+    align-items: flex-start;
+  }
+  .summer-league-row h3 {
+    line-height: 1.25;
+  }
+}
+
 .venue-logo {
   width: 50px;
   height: 50px;

@@ -4,6 +4,8 @@ import {
   applySettingsFilters,
   find_games_for_date,
   getGroupedTeamOptions,
+  getNextAvailableGame,
+  getSeasonCategory,
   getSelectedTeamDateRange,
   getTeamOptions,
   getTrackedLeagueOptions,
@@ -12,6 +14,9 @@ import {
 import DateRow from './components/date-row.jsx'
 import GameRow from './components/game-row.jsx'
 import LiveScoreNotifications from './components/live-score-notifications.jsx'
+import NextGamesNotice from './components/next-games-notice.jsx'
+import LeagueTable from './components/league-table.jsx'
+import MvpTable from './components/mvp-table.jsx'
 import {Streams} from './components/streams.jsx'
 import { useMatchUpdates, MatchProvider } from './context/match-context.jsx'
 
@@ -73,6 +78,7 @@ function LeagueMatches() {
   });
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [settings, setSettings] = useState(readStoredSettings);
+  const [activeLeagueView, setActiveLeagueView] = useState(null);
   const { updateMatch, individualMatches, clearNotifications } = useMatchUpdates();
   const individualMatchesRef = useRef(individualMatches);
   individualMatchesRef.current = individualMatches;
@@ -82,6 +88,10 @@ function LeagueMatches() {
   const visibleMatches = useMemo(
     () => applySettingsFilters(matches || [], settings),
     [matches, settings]
+  );
+  const nextAvailableGame = useMemo(
+    () => getNextAvailableGame(settings.selectedTeam, settings.enabledLeagueIds),
+    [settings.selectedTeam, settings.enabledLeagueIds]
   );
 
   const handleSocketMessage = useCallback((message) => {
@@ -187,6 +197,32 @@ function LeagueMatches() {
   const teamOptions = getTeamOptions();
   const selectedTeamValue = teamOptions.includes(settings.selectedTeam) ? settings.selectedTeam : 'All teams';
   const hasSelectedTeam = selectedTeamValue !== 'All teams';
+  const currentSeason = getSeasonCategory(new Date());
+  const isSummerBreak = currentSeason === 'summer';
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+  const yesterdayKey = yesterday.toISOString().split('T')[0];
+  useEffect(() => {
+    if (!isSummerBreak) return;
+    setCollapsedDates(current => {
+      if (!current.has(yesterdayKey)) return current;
+      const next = new Set(current);
+      next.delete(yesterdayKey);
+      return next;
+    });
+  }, [isSummerBreak, yesterdayKey]);
+  const orderedMatches = useMemo(() => {
+    const matchesToOrder = visibleMatches || [];
+    if (!isSummerBreak) return matchesToOrder;
+    return [...matchesToOrder].sort(([firstDate], [secondDate]) => {
+      if (firstDate === yesterdayKey) return -1;
+      if (secondDate === yesterdayKey) return 1;
+      return firstDate.localeCompare(secondDate);
+    });
+  }, [visibleMatches, isSummerBreak, yesterdayKey]);
+  const showNextGamesNotice = isSummerBreak ||
+    !nextAvailableGame ||
+    nextAvailableGame.startTime.getTime() - Date.now() > 7 * 24 * 60 * 60 * 1000;
 
   return <>
     <LiveScoreNotifications />
@@ -290,7 +326,14 @@ function LeagueMatches() {
       </div>
     )}
 
-    {(visibleMatches || []).map(([date, games]) => {
+    {showNextGamesNotice && (
+      <NextGamesNotice
+        game={isSummerBreak ? null : nextAvailableGame}
+        season={isSummerBreak ? 'summer' : null}
+      />
+    )}
+
+    {(orderedMatches || []).map(([date, games]) => {
       const isExpanded = !collapsedDates.has(date);
       const matchesId = `matches-${date}`;
 
@@ -330,6 +373,36 @@ function LeagueMatches() {
         </div>
       </div>
     })}
+
+    {isSummerBreak && (
+      <section className="summer-leagues" aria-labelledby="summer-leagues-title">
+        <h2 id="summer-leagues-title">League information</h2>
+        <div className="summer-league-list">
+          {trackedLeagues
+            .filter(({ id }) => settings.enabledLeagueIds.includes(id))
+            .map(({ id, name }) => (
+              <div className="summer-league-row" key={id}>
+                <h3>{name}</h3>
+                <div className="summer-league-actions">
+                  <button type="button" onClick={() => setActiveLeagueView({ type: 'mvp', id, name })}>MVP</button>
+                  <button type="button" onClick={() => setActiveLeagueView({ type: 'table', id, name })}>Table</button>
+                </div>
+              </div>
+            ))}
+        </div>
+      </section>
+    )}
+
+    {activeLeagueView?.type === 'mvp' && (
+      <MvpTable tournamentId={activeLeagueView.id} onClose={() => setActiveLeagueView(null)} />
+    )}
+    {activeLeagueView?.type === 'table' && (
+      <LeagueTable
+        tournamentId={activeLeagueView.id}
+        teamNames={[]}
+        onClose={() => setActiveLeagueView(null)}
+      />
+    )}
   </>
 }
 

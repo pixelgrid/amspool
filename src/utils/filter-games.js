@@ -106,6 +106,81 @@ export function getSelectedTeamDateRange(selectedTeam = 'All teams') {
   return [startDate, endDate];
 }
 
+export function getSeasonCategory(date) {
+  if (!(date instanceof Date) || Number.isNaN(date.getTime())) {
+    return 'regular';
+  }
+
+  const month = date.getMonth();
+  const day = date.getDate();
+
+  if (month === 11 || (month === 0 && day <= 7)) {
+    return 'christmas';
+  }
+
+  if (month >= 5 && month <= 7) {
+    return 'summer';
+  }
+
+  const easterSunday = getEasterSunday(date.getFullYear());
+  const easterStart = new Date(easterSunday);
+  easterStart.setDate(easterStart.getDate() - 14);
+  const easterEnd = new Date(easterSunday);
+  easterEnd.setDate(easterEnd.getDate() + 7);
+
+  if (date >= easterStart && date <= easterEnd) {
+    return 'easter';
+  }
+
+  return 'regular';
+}
+
+function getEasterSunday(year) {
+  const a = year % 19;
+  const b = Math.floor(year / 100);
+  const c = year % 100;
+  const d = Math.floor(b / 4);
+  const e = b % 4;
+  const f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4);
+  const k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day = ((h + l - 7 * m + 114) % 31) + 1;
+  return new Date(year, month - 1, day);
+}
+
+export function getNextAvailableGame(selectedTeam = 'All teams', enabledLeagueIds) {
+  const today = new Date();
+  const enabledIds = enabledLeagueIds?.length
+    ? enabledLeagueIds
+    : getTrackedLeagueOptions().map(({ id }) => id);
+  let nextGame = null;
+
+  for (const { id, matches } of trackedLeagues) {
+    if (!enabledIds.includes(id)) continue;
+
+    for (const match of matches) {
+      if (selectedTeam !== 'All teams' &&
+          match.playerA !== selectedTeam &&
+          match.playerB !== selectedTeam) {
+        continue;
+      }
+
+      const startTime = match.startTime ? new Date(match.startTime) : null;
+      if (!startTime || Number.isNaN(startTime.getTime()) || startTime <= today) continue;
+      if (!nextGame || startTime < nextGame.startTime) {
+        nextGame = { ...match, startTime };
+      }
+    }
+  }
+
+  return nextGame;
+}
+
 export function applySettingsFilters(matches = [], settings = {}) {
   const selectedTeam = settings.selectedTeam || 'All teams';
   const enabledLeagueIds = settings.enabledLeagueIds?.length

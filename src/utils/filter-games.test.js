@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { getTrackedLeagueOptions, getLeagueFixtures, getTeamOptions, getGroupedTeamOptions, getSelectedTeamDateRange, applySettingsFilters } from './filter-games.js';
+import { getTrackedLeagueOptions, getLeagueFixtures, getTeamOptions, getGroupedTeamOptions, getSelectedTeamDateRange, getSeasonCategory, applySettingsFilters } from './filter-games.js';
 import { normalizeSubMatch } from './normalize-sub-match.js';
 import { extractDataFromHTML } from './extract-match-details-from-html.js';
 import { JSDOM } from 'jsdom';
@@ -42,6 +42,13 @@ test('team-specific windows include previous matches and continue to the end of 
 
   assert.ok(rangeStart <= new Date());
   assert.ok(rangeEnd >= rangeStart);
+});
+
+test('next game categories map to seasonal artwork states', () => {
+  assert.equal(getSeasonCategory(new Date('2026-12-24T12:00:00')), 'christmas');
+  assert.equal(getSeasonCategory(new Date('2026-04-05T12:00:00')), 'easter');
+  assert.equal(getSeasonCategory(new Date('2026-07-15T12:00:00')), 'summer');
+  assert.equal(getSeasonCategory(new Date('2026-10-15T12:00:00')), 'regular');
 });
 
 test('settings filter keeps only selected team and enabled leagues', () => {
