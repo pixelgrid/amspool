@@ -2034,8 +2034,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -4025,8 +4025,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -8641,8 +8641,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -9790,8 +9790,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -15312,8 +15312,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -15781,8 +15781,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -21320,8 +21320,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -22452,8 +22452,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -27080,8 +27080,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -29064,8 +29064,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -32845,8 +32845,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -35708,8 +35708,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -38605,8 +38605,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -42121,8 +42121,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -44564,8 +44564,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -48792,8 +48792,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -50361,8 +50361,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -55431,8 +55431,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -55836,8 +55836,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -61827,8 +61827,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -62507,8 +62507,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -67560,8 +67560,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -69151,8 +69151,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -73352,8 +73352,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -75790,8 +75790,8 @@ export default [
     "teamA": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
@@ -79112,8 +79112,8 @@ export default [
     "teamB": [
       {
         "playerId": 30252431,
-        "name": "Boss Ladies Doubles",
-        "url": "https://cuescore.com/player/Boss+Ladies+Doubles/30252431",
+        "name": "Michelle Konynenberg-Harrison",
+        "url": "https://cuescore.com/player/Michelle+Konynenberg-Harrison/30252431",
         "mvp": "0.0%",
         "stats": {
           "8-Ball": {
