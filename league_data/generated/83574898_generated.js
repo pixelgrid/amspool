@@ -840,6 +840,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -3455,6 +3460,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -4225,6 +4235,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -7468,6 +7483,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -7615,6 +7635,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -11005,6 +11030,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -11933,6 +11963,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -14395,6 +14430,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -16079,6 +16119,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -17883,6 +17928,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -20063,6 +20113,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -21167,6 +21222,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -24150,6 +24210,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -24626,6 +24691,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -28016,6 +28086,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -28578,6 +28653,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
@@ -31369,6 +31449,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ]
   },
@@ -32660,6 +32745,11 @@ export default [
             "framesLost": null
           }
         }
+      },
+      {
+        "playerId": 16265656,
+        "url": "https://cuescore.com/player/Carlo+Jonk/16265656",
+        "name": "Carlo Jonk"
       }
     ],
     "teamB": [
