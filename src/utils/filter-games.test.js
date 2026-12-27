@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { getTrackedLeagueOptions, getLeagueFixtures, getTeamOptions, getGroupedTeamOptions, getSelectedTeamDateRange, getSeasonCategory, applySettingsFilters } from './filter-games.js';
+import { getTrackedLeagueOptions, getLeagueFixtures, getTeamOptions, getGroupedTeamOptions, getNextPlayingDates, getSeasonCategory, applySettingsFilters } from './filter-games.js';
 import { normalizeSubMatch } from './normalize-sub-match.js';
 import { extractDataFromHTML } from './extract-match-details-from-html.js';
 import { JSDOM } from 'jsdom';
@@ -37,14 +37,32 @@ test('team lists are grouped by league and exclude venue names', () => {
   assert.equal(hasVenueName, false);
 });
 
-test('team-specific windows include previous matches and continue to the end of the league', () => {
-  const [rangeStart, rangeEnd] = getSelectedTeamDateRange('Noord Boven t IJ 26/27');
+test('schedule includes the next seven unique playing dates', () => {
+  const startDate = new Date();
+  const dates = getNextPlayingDates(startDate);
+  const todayKey = startDate.toISOString().split('T')[0];
+  const futureDates = dates.filter(date => date >= todayKey);
 
-  assert.ok(rangeStart <= new Date());
-  assert.ok(rangeEnd >= rangeStart);
+  assert.ok(futureDates.length > 0 && futureDates.length <= 7);
+  assert.deepEqual(futureDates, [...new Set(futureDates)].sort());
 });
 
-test('next game categories map to seasonal artwork states', () => {
+test('schedule includes yesterday only when fixtures exist on that date', () => {
+  const startDate = new Date();
+  const yesterday = new Date(startDate);
+  yesterday.setUTCDate(yesterday.getUTCDate() - 1);
+  const yesterdayKey = yesterday.toISOString().split('T')[0];
+  const hadGamesYesterday = getTrackedLeagueOptions()
+    .flatMap(({ id }) => getLeagueFixtures(id))
+    .some(match => match.startTime &&
+      new Date(match.startTime).toISOString().split('T')[0] === yesterdayKey);
+  const dates = getNextPlayingDates(startDate);
+
+  assert.equal(dates.includes(yesterdayKey), hadGamesYesterday);
+  if (hadGamesYesterday) assert.equal(dates[0], yesterdayKey);
+});
+
+test('next game categories map to seasonal notice states', () => {
   assert.equal(getSeasonCategory(new Date('2026-12-24T12:00:00')), 'christmas');
   assert.equal(getSeasonCategory(new Date('2026-04-05T12:00:00')), 'easter');
   assert.equal(getSeasonCategory(new Date('2026-07-15T12:00:00')), 'summer');

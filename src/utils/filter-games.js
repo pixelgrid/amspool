@@ -67,43 +67,44 @@ export function getTeamOptions() {
   return ['All teams', ...getGroupedTeamOptions().flatMap(({ teams }) => teams)];
 }
 
-export function getSelectedTeamDateRange(selectedTeam = 'All teams') {
-  const today = new Date();
-  const startDate = new Date(today);
-  const endDate = new Date(today);
+export function getNextPlayingDates(startDate = new Date(), selectedTeam = 'All teams', enabledLeagueIds) {
+  const startDateKey = startDate instanceof Date && !Number.isNaN(startDate.getTime())
+    ? startDate.toISOString().split('T')[0]
+    : null;
+  if (!startDateKey) return [];
 
-  if (selectedTeam === 'All teams') {
-    startDate.setDate(startDate.getDate() - 1);
-    endDate.setDate(endDate.getDate() + 6);
-    return [startDate, endDate];
-  }
+  const yesterday = new Date(startDate);
+  yesterday.setUTCDate(yesterday.getUTCDate() - 1);
+  const yesterdayKey = yesterday.toISOString().split('T')[0];
+  const enabledIds = enabledLeagueIds?.length
+    ? enabledLeagueIds
+    : getTrackedLeagueOptions().map(({ id }) => id);
+  const futurePlayingDates = new Set();
+  let playedYesterday = false;
 
-  let earliestMatchDate = null;
-  let latestMatchDate = null;
+  for (const { id, matches } of trackedLeagues) {
+    if (!enabledIds.includes(id)) continue;
 
-  for (const { matches } of trackedLeagues) {
     for (const match of matches) {
+      if (selectedTeam !== 'All teams' &&
+          match.playerA !== selectedTeam &&
+          match.playerB !== selectedTeam) {
+        continue;
+      }
+
       const startTime = match.startTime ? new Date(match.startTime) : null;
-      if (!startTime) continue;
-      const isSelectedTeamMatch = match.playerA === selectedTeam || match.playerB === selectedTeam;
-      if (!isSelectedTeamMatch) continue;
-      if (!earliestMatchDate || startTime < earliestMatchDate) {
-        earliestMatchDate = startTime;
-      }
-      if (startTime >= today && (!latestMatchDate || startTime > latestMatchDate)) {
-        latestMatchDate = startTime;
-      }
+      if (!startTime || Number.isNaN(startTime.getTime())) continue;
+
+      const date = startTime.toISOString().split('T')[0];
+      if (date === yesterdayKey) playedYesterday = true;
+      else if (date >= startDateKey) futurePlayingDates.add(date);
     }
   }
 
-  if (earliestMatchDate) {
-    startDate.setTime(earliestMatchDate.getTime());
-  }
-  if (latestMatchDate) {
-    endDate.setTime(latestMatchDate.getTime());
-  }
-
-  return [startDate, endDate];
+  return [
+    ...(playedYesterday ? [yesterdayKey] : []),
+    ...[...futurePlayingDates].sort().slice(0, 7),
+  ];
 }
 
 export function getSeasonCategory(date) {

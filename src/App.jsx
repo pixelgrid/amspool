@@ -4,9 +4,9 @@ import {
   applySettingsFilters,
   find_games_for_date,
   getGroupedTeamOptions,
+  getNextPlayingDates,
   getNextAvailableGame,
   getSeasonCategory,
-  getSelectedTeamDateRange,
   getTeamOptions,
   getTrackedLeagueOptions,
 } from './utils/filter-games.js'
@@ -71,11 +71,7 @@ function App(){
 
 function LeagueMatches() {
   const [matches, setMatches] = useState(null);
-  const [collapsedDates, setCollapsedDates] = useState(() => {
-    const yesterday = new Date();
-    yesterday.setUTCDate(yesterday.getUTCDate() - 1);
-    return new Set([yesterday.toISOString().split('T')[0]]);
-  });
+  const [collapsedDates, setCollapsedDates] = useState(() => new Set());
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [settings, setSettings] = useState(readStoredSettings);
   const [activeLeagueView, setActiveLeagueView] = useState(null);
@@ -156,22 +152,16 @@ function LeagueMatches() {
   useEffect(() => {
     const urlParams = new URLSearchParams(window.location.search);
     const urlDate = urlParams.get("date");
-    const selectedTeam = settings.selectedTeam || 'All teams';
-    const [rangeStart, rangeEnd] = getSelectedTeamDateRange(selectedTeam);
-    const startDate = urlDate ? new Date(urlDate) : new Date(rangeStart);
-    const endDate = selectedTeam === 'All teams' ? new Date(rangeEnd) : new Date(rangeEnd);
+    const playingDates = getNextPlayingDates(
+      urlDate ? new Date(urlDate) : new Date(),
+      settings.selectedTeam,
+      settings.enabledLeagueIds
+    );
 
-    const result = [];
-    const cursor = new Date(startDate);
-
-    for (; cursor <= endDate; cursor.setDate(cursor.getDate() + 1)) {
-      const res = find_games_for_date(cursor);
-      if (res[1].length > 0) {
-        result.push(res);
-      }
-    }
-    setMatches(result);
-  }, [settings.selectedTeam]);
+    setMatches(playingDates
+      .map(date => find_games_for_date(new Date(`${date}T00:00:00Z`)))
+      .filter(([, leagues]) => leagues.length > 0));
+  }, [settings.selectedTeam, settings.enabledLeagueIds]);
 
   useEffect(() => {
     const today = new Date().toISOString().split('T')[0]
@@ -199,27 +189,7 @@ function LeagueMatches() {
   const hasSelectedTeam = selectedTeamValue !== 'All teams';
   const currentSeason = getSeasonCategory(new Date());
   const isSummerBreak = currentSeason === 'summer';
-  const yesterday = new Date();
-  yesterday.setDate(yesterday.getDate() - 1);
-  const yesterdayKey = yesterday.toISOString().split('T')[0];
-  useEffect(() => {
-    if (!isSummerBreak) return;
-    setCollapsedDates(current => {
-      if (!current.has(yesterdayKey)) return current;
-      const next = new Set(current);
-      next.delete(yesterdayKey);
-      return next;
-    });
-  }, [isSummerBreak, yesterdayKey]);
-  const orderedMatches = useMemo(() => {
-    const matchesToOrder = visibleMatches || [];
-    if (!isSummerBreak) return matchesToOrder;
-    return [...matchesToOrder].sort(([firstDate], [secondDate]) => {
-      if (firstDate === yesterdayKey) return -1;
-      if (secondDate === yesterdayKey) return 1;
-      return firstDate.localeCompare(secondDate);
-    });
-  }, [visibleMatches, isSummerBreak, yesterdayKey]);
+  const orderedMatches = visibleMatches;
   const showNextGamesNotice = isSummerBreak ||
     !nextAvailableGame ||
     nextAvailableGame.startTime.getTime() - Date.now() > 7 * 24 * 60 * 60 * 1000;
