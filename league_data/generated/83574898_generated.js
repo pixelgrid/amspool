@@ -31148,7 +31148,7 @@ export default [
     "playerB": "Boven 't IJ",
     "playerAUrl": "https://cuescore.com/team/Brokum/86164435",
     "playerBUrl": "https://cuescore.com/team/Boven+%27t+IJ/83804128",
-    "startTime": "2027-05-23T11:00:00Z",
+    "startTime": "2027-05-30T11:00:00Z",
     "venueData": {
       "venueName": "Mokum Pool & Darts",
       "venueID": "60451687",
